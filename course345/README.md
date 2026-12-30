@@ -1,10 +1,30 @@
 # CS182 · Quick, Draw! Recognition from Early Strokes
 
+**2026-12-30 逐笔识别对照**　[坐标 Transformer 与 ResNet-18 的 A–F 训练设置](docs/af52.md) · [校准后 80% 停止的进度与结果](outputs/af52/进度与结果.md)。新实验与旧 50 轮流程核验分开列出。
+
 上海科技大学 CS182 Introduction to Machine Learning，2026 秋季课程项目 Problem #1。每次揭示一笔，系统决定继续观察或立即预测类别。我们比较不同笔画预算下的识别准确率、提前停止节省的笔画数，以及容易混淆的类别和典型误判。
 
 **2026-12-27 课程集更新**　[实验笔记与结果索引](docs/study345.md) · [复现实验](docs/run345.md) · [独立核查](docs/audit345.md) · [交互说明](quick-draw-345.html)。在组内版本 `644907c` 的数据划分和评测定义上完成了全部 345 类的冻结测试。完整测试集为 103,500 张，扰动实验为其中按类抽样的 10,350 张。
 
 新实验入口位于 [study](study/)，基础仓库原有的[方法与实验记录](docs/methods.md)和[进展与分工](docs/progress_log.md)保留历史状态。下方步骤可用于原版 Runner，请按[新实验说明](docs/run345.md)安装额外依赖并复现本次结果。
+
+## 当前主评测 · 首次达到固定置信度
+
+[置信度校准后的 13 组结果](outputs/confidence_cal/校准后对照.md) · [训练数据、笔序与融合核查](outputs/confidence_cal/训练设置核查.md) · [配对比较 CSV](outputs/confidence_cal/paired.csv)。跨模型比较优先查看分笔次校准结果，同时保留下方原分数对照。已有缓存下运行 `python study/calibration_report.py` 可复核首次达标时刻和统计表。
+
+[查看 13 个模型的评测表](outputs/fixed_confidence/固定置信度评测.md) · [全部阈值 CSV](outputs/fixed_confidence/metrics.csv) · [停笔分布 CSV](outputs/fixed_confidence/by_stroke.csv)
+
+每次输入一笔，当前最高类别分数第一次达到或超过 80% 就回答，至末笔未达标则用末笔答案。另报 50%、60%、70%、85%、90%、95% 的结果。同一个门槛用于全部模型，每张画独立决定，按全部原画统计平均笔数和准确率。另报达标率、达标准确率、画完前停止且答对的比例。固定笔数和按平均笔数对齐的实验保留为补充对照。
+
+在本机已有逐笔预测缓存的 `course345` 目录运行以下命令。固定阈值脚本只需 NumPy。历史 Runner 的阈值边界和预算设定保持原样，复现本表请使用以下脚本。
+
+```sh
+python study/fixed_confidence.py
+python study/check_confidence.py
+python -m unittest discover -s tests -p test_fixed_confidence.py -v
+```
+
+另设主阈值可运行 `python study/fixed_confidence.py --primary 0.75 --output outputs/confidence_75`。历史逐笔预测是必需输入，文件清单及校验值见 [manifest.json](outputs/fixed_confidence/manifest.json)。如缺少原六个长训模型与几何增强模型的缓存，可用 `python study/fetch_confidence.py ../../auto/offline-queue/l40s_exec.py` 从已有实验目录读取。
 
 ## 从新克隆到首次评测
 

@@ -1,0 +1,8 @@
+{
+  "arm": "grouped",
+  "parent_sha256": "642fb1d42d6079e9ead6cf9d1177509b880828938600431a7ce614ec726dc9f0",
+  "epochs": 4,
+  "batch": 256,
+  "seed": 313,
+  "penalty": 2.0
+}

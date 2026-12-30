@@ -1,0 +1,9 @@
+{
+  "seconds": 6.462097406387329,
+  "files": {
+    "mix_iid.npz": "97d57fc5e123e1c82a9fe05e7a5a5dae4bcb4ab3c0b73398e41bbaaab37fd330",
+    "mix_cluster.npz": "85ec15a64e9cc58d31b1c72e61f831ec5709538d7a7b25f523f9e395f5ebd0f6",
+    "mix_test.npz": "5c29212b75cea5abcae341b1f45eca3b07bbe854d548d78e95c7603e4ece21d2",
+    "mix_cal.npz": "71d8f6f892b2f176c6f6307102afdc6de2d1c75d633c7acae966f24a96a96aa0"
+  }
+}

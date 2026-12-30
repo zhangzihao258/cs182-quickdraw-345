@@ -1,0 +1,47 @@
+{
+  "iid": {
+    "seconds": 2.3016622066497803,
+    "files": {
+      "iid_iid.npz": "fe9dbefe32b1eb056d1224dbb6777dcb28260f3cc7b0bd8cd6fd90da4f56b421",
+      "iid_cluster.npz": "ce7a31c7ff2a8807d6c3e99df4d73b7802efaa9a54a5d01546de09f7090daee4",
+      "iid_test.npz": "fc7a797636898b5ca36e6dc4ed4a0ff446098b4b2cd2d2faf8f845330962a623",
+      "iid_cal.npz": "365f987cfe70940bac91892dcfa06b48e55d5c901f6bb301a677f78ab919384d"
+    }
+  },
+  "grouped": {
+    "seconds": 6.3160929679870605,
+    "files": {
+      "grouped_iid.npz": "b676c9e78a0bc8fdce009eda8ff00246e980be2ff056415c81c4be67decf65ad",
+      "grouped_cluster.npz": "90ede68aaa20cc2091686d76851aa2f1da6234c12523c0a3415baf15f1565dd7",
+      "grouped_test.npz": "1a2dd931f447e3b3146580b236943b6a6ea293d769165376c976351a259acc0c",
+      "grouped_cal.npz": "f717c9ebf2036293d2ee2175d2065d34c0100663500529eae4b0b5f592467a79"
+    }
+  },
+  "mix": {
+    "seconds": 6.462097406387329,
+    "files": {
+      "mix_iid.npz": "97d57fc5e123e1c82a9fe05e7a5a5dae4bcb4ab3c0b73398e41bbaaab37fd330",
+      "mix_cluster.npz": "85ec15a64e9cc58d31b1c72e61f831ec5709538d7a7b25f523f9e395f5ebd0f6",
+      "mix_test.npz": "5c29212b75cea5abcae341b1f45eca3b07bbe854d548d78e95c7603e4ece21d2",
+      "mix_cal.npz": "71d8f6f892b2f176c6f6307102afdc6de2d1c75d633c7acae966f24a96a96aa0"
+    }
+  },
+  "short": {
+    "seconds": 6.435734510421753,
+    "files": {
+      "short_iid.npz": "f5fe86839090b6141e38d38e09507c655c64331770aea10d7d988a8d9efd7fde",
+      "short_cluster.npz": "927094a9bfb7f0da9e553f615aacde3fda4b71a29ec9d73d34487be912e6b348",
+      "short_test.npz": "7cd7f9fbee92b94ce42bfca9bd74820d184bfb63b7c5401686de9b438c898670",
+      "short_cal.npz": "60b967002b30a129833e9f5f3c9f232a4a78592fd1c6419fc070dc426bc2cbb5"
+    }
+  },
+  "long": {
+    "seconds": 6.531337261199951,
+    "files": {
+      "long_iid.npz": "ed830166446a48ed01955329bf0c91c2437cae1bd8211e4a0c274604b7019708",
+      "long_cluster.npz": "4be889922aa3d18824fddb3942557e134cc8605964f72f7122cf4a3984d3a45b",
+      "long_test.npz": "951ce65bffd22cbc768877023e6f062bfa7f067279f2a0831f33aadacf16077b",
+      "long_cal.npz": "65c7ca41b936dd648344ba10a87fade0dd822b0e0b8c400c9502a43ad5ffb779"
+    }
+  }
+}

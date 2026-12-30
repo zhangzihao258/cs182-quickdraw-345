@@ -1,0 +1,62 @@
+Wed Dec 30 14:13:10 2026 0
+{"epoch": 1, "step": 1, "seen": 280, "loss": 5.957162039620536, "seconds": 1.6117537021636963, "MB": 2687}
+{"started": true, "epoch": 1, "step": 12, "views": 3360, "loss": 5.800153459821429}
+Wed Dec 30 14:30:30 2026 1
+{"shared_gpu": true}
+{"epoch": 1, "step": 50, "seen": 14000, "loss": 5.471215401785714, "seconds": 58.889037132263184, "MB": 2776}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"epoch": 1, "step": 400, "seen": 112000, "loss": 4.233618303571428, "seconds": 608.7062969207764, "MB": 2776}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"epoch": 1, "step": 800, "seen": 224000, "loss": 3.6208523995535713, "seconds": 1227.0257663726807, "MB": 2776}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"epoch": 1, "step": 1200, "seen": 336000, "loss": 3.294902157738095, "seconds": 1831.5470218658447, "MB": 2776}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"epoch": 1, "step": 1600, "seen": 448000, "loss": 3.0905613839285713, "seconds": 2420.327700853348, "MB": 2776}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"epoch": 1, "views": 483000, "steps": 1725, "loss": 3.0386423395445132, "seconds": 2615.4571561813354, "signature": "bf378afc059bca082b189228a24f58acd5de40d358dbb526a013b4c49e0c8bd7", "full": 297225, "mean": 3.7709565217391305}

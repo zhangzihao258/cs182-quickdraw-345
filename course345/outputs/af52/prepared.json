@@ -1,0 +1,605 @@
+{
+  "checks": {
+    "2": "f3ed6278d78d46edcad6b88b2fec7555ed9e10483d651d28ebe44050cf92ec5d",
+    "4": "792bc6154ac4353c647960c7ef30aeb88222802e136d19d741e678aae4a2be74",
+    "6": "ab7eba4e6730e5a718129082d23cacd58dcf654f27fd0ad5611ce024b539d79e",
+    "8": "50d68efac4656e987dcf20c9939a6646d82b5a74beced410f3b09d823c72d9c0",
+    "10": "93a620153471225923b2d60c5ce3b1ceb1b7ab0a11cd938360490d1f3794de99",
+    "12": "3025565ae1bdcfab79b1d9107aabc723031e697ee6269e186126254c737c4b9c",
+    "14": "f89ad9917665c705525dd89d3f36c63c0ea013071767f571d06b4f2cb0bbd5cd",
+    "16": "5dc23b31eeec289d48f3a1dfd460578b4e418a22ae863fca786384a6a2503e4c"
+  },
+  "hist": {
+    "B": [
+      {
+        "sha": "bf378afc059bca082b189228a24f58acd5de40d358dbb526a013b4c49e0c8bd7",
+        "partial": 185775,
+        "first": 131275,
+        "mean": 3.7709565217391305
+      },
+      {
+        "sha": "5ee557461eeffc6dd5945bc6913dc598f9e4802dca6607dc53d486b20e3df848",
+        "partial": 185949,
+        "first": 130740,
+        "mean": 3.773335403726708
+      },
+      {
+        "sha": "a6c0b23e256f73df5ef41c0d652df95600ef6fd2951b72ea8f9ffce09e5859ac",
+        "partial": 186602,
+        "first": 131107,
+        "mean": 3.764455486542443
+      },
+      {
+        "sha": "9a0d97b9d4810a65cd378b2f2858fb5552be8264c99625fe82108c8ffaf7c9b4",
+        "partial": 186292,
+        "first": 131023,
+        "mean": 3.7682111801242235
+      },
+      {
+        "sha": "ba762b08bde365712d31d08e5deb034c61a76d7f8d39ba529c98d7d40603e706",
+        "partial": 186073,
+        "first": 131073,
+        "mean": 3.768904761904762
+      },
+      {
+        "sha": "e8125b3a727ba16570b481aa0dff79f8c3c730005a8bfce7f8aba3e2a1832b60",
+        "partial": 186056,
+        "first": 130746,
+        "mean": 3.7700103519668735
+      },
+      {
+        "sha": "73d1fadf6c0088101f8ecf510be5f02a1658472e4585de0d8e2139d660dbf38a",
+        "partial": 186485,
+        "first": 131134,
+        "mean": 3.76712215320911
+      },
+      {
+        "sha": "6020b582b7a82c0bbe37856cdf0694127022f878ab642368ba31c4e84d1c96b7",
+        "partial": 186481,
+        "first": 131243,
+        "mean": 3.769581780538302
+      },
+      {
+        "sha": "c58b1aafe3c0a5106435b6b4b8d956c12d7d2766c39b0d8ac6066920e1755fab",
+        "partial": 186658,
+        "first": 131417,
+        "mean": 3.7645507246376813
+      },
+      {
+        "sha": "ca8d9eeb4716cc0b4c1eff8874f1245874621177d82c302f43ad1fb0f0048e0c",
+        "partial": 186655,
+        "first": 131359,
+        "mean": 3.764712215320911
+      },
+      {
+        "sha": "cbfc94f2cefe15cbb539fb1fac59422406c8b775868a5b0d3493d307d7dcad1a",
+        "partial": 186462,
+        "first": 131208,
+        "mean": 3.767935817805383
+      },
+      {
+        "sha": "c147607a0152bf093a49041f889c12c68022dbf7428b0ce1f4ffa217604343c2",
+        "partial": 186107,
+        "first": 131271,
+        "mean": 3.76927950310559
+      },
+      {
+        "sha": "3b496ce5cb129a2cf684d04748f83fd35ce1dd6deb3c9ec35e56b9ff21d8742b",
+        "partial": 186662,
+        "first": 131470,
+        "mean": 3.7665465838509316
+      },
+      {
+        "sha": "5d58ea8366655bc21bfc7a795ff0f657ee45818769e199380189c84d405352f7",
+        "partial": 186698,
+        "first": 131548,
+        "mean": 3.765567287784679
+      },
+      {
+        "sha": "89225d845039ad727b4dd630ff79f0ab6cff094e26fbb5d5f96274dd13afc5ac",
+        "partial": 186224,
+        "first": 131054,
+        "mean": 3.7633457556935817
+      },
+      {
+        "sha": "85b4c4b07e5966f4f9b6f867d2a3646e235f473607db45254b8c31fce48ee849",
+        "partial": 186693,
+        "first": 131403,
+        "mean": 3.7644658385093166
+      }
+    ],
+    "A": [
+      {
+        "sha": "8caefab83ceb73181c73996f248a278f29bce30c4f0dd3ed077c40c7b8e5207a",
+        "partial": 0,
+        "first": 69132,
+        "mean": 4.955211180124223
+      },
+      {
+        "sha": "08990652f0de7ed4bf6d7e1e465ebe6ecba459a732e42aac0a9910c25892f32f",
+        "partial": 0,
+        "first": 69132,
+        "mean": 4.955211180124223
+      },
+      {
+        "sha": "0d4cc8e2175c539adb04f0e32c765ae28585f4feefbd9b9f4a15889a75d72fcb",
+        "partial": 0,
+        "first": 69132,
+        "mean": 4.955211180124223
+      },
+      {
+        "sha": "c1194bb43f98b697e268d255904f1c2f89b58c5d4651776cf2f330d4376e7fce",
+        "partial": 0,
+        "first": 69132,
+        "mean": 4.955211180124223
+      },
+      {
+        "sha": "783074049a971da420a00daf030fcb2cc25bf4b8e5c3f41b69f06cbca7ba4e6f",
+        "partial": 0,
+        "first": 69132,
+        "mean": 4.955211180124223
+      },
+      {
+        "sha": "1f01f16067019cb637aefc7b48d4fa6ee8f05b7fe8cfcd1ea7cf24cf02a0c0dd",
+        "partial": 0,
+        "first": 69132,
+        "mean": 4.955211180124223
+      },
+      {
+        "sha": "d00e77ff846c008864b7c7a681bac065ef2135034703f9eb1a0741161a1d50a5",
+        "partial": 0,
+        "first": 69132,
+        "mean": 4.955211180124223
+      },
+      {
+        "sha": "c93f3ea10ae7041f436684ab1af93a3b90bd949db897da3037aced92eb9d8a35",
+        "partial": 0,
+        "first": 69132,
+        "mean": 4.955211180124223
+      },
+      {
+        "sha": "1b9059217e6c74514c456c5ee4ca9d0fd63c39f71725d252ea08e44506c4d7c3",
+        "partial": 0,
+        "first": 69132,
+        "mean": 4.955211180124223
+      },
+      {
+        "sha": "0974b4c3a7fb5d9123218bfbe18c28abeaf0d8409bca06282ea83a1130b82276",
+        "partial": 0,
+        "first": 69132,
+        "mean": 4.955211180124223
+      },
+      {
+        "sha": "e36f74ca3c56a5de8208e0bcd4a6f692b5e478f3d2fd14a388613ad18eb8fd9a",
+        "partial": 0,
+        "first": 69132,
+        "mean": 4.955211180124223
+      },
+      {
+        "sha": "d368f8d42c3c46993fa1af9c4c62d3cf6313f556512966b20e4951a269ef338f",
+        "partial": 0,
+        "first": 69132,
+        "mean": 4.955211180124223
+      },
+      {
+        "sha": "eed73f688c9c87113c4567fd3e856be83717f276058040ad65c2c51767b3148d",
+        "partial": 0,
+        "first": 69132,
+        "mean": 4.955211180124223
+      },
+      {
+        "sha": "f475792f130b567e6c7362284d659bcccb9268ff731ac80440c6dd7ba925c5ef",
+        "partial": 0,
+        "first": 69132,
+        "mean": 4.955211180124223
+      },
+      {
+        "sha": "926beded226884ab6003e0dc08e6bdd9c81fe16994f1ff0e0f565ee807301744",
+        "partial": 0,
+        "first": 69132,
+        "mean": 4.955211180124223
+      },
+      {
+        "sha": "afe2020bfbcea749a360145b214652f50cb9edda1b8a16d7a49d13cabe8edb64",
+        "partial": 0,
+        "first": 69132,
+        "mean": 4.955211180124223
+      }
+    ],
+    "C": [
+      {
+        "sha": "a7f6a5e9ec7bf6976cf3c782cb975aab48452e8ec6ffa281f71420c07ef08dea",
+        "partial": 241500,
+        "first": 158914,
+        "mean": 3.5251407867494824
+      },
+      {
+        "sha": "253c54fef304a514f1f018812f8626577cc81371e04eb5ec45d37411ea4df229",
+        "partial": 241500,
+        "first": 158775,
+        "mean": 3.5246915113871635
+      },
+      {
+        "sha": "67296346c53c42bd6617bf2ddc71b32b7e00967ce542d85769938f83aba29b35",
+        "partial": 241500,
+        "first": 158962,
+        "mean": 3.526929606625259
+      },
+      {
+        "sha": "b458d7984226fa075cdb2ff5fcf84c7980d1a2bf8d8ff4ae7d8a41debdadc4cf",
+        "partial": 241500,
+        "first": 158245,
+        "mean": 3.5213312629399587
+      },
+      {
+        "sha": "03186485f8a138a47b2c6f3ca3ad9c2b6beedbd4c8fce5def353acc1fd2ad861",
+        "partial": 241500,
+        "first": 158885,
+        "mean": 3.521888198757764
+      },
+      {
+        "sha": "d9595bc095da1d4bdd026d7e7bd5b64f2213d85d0daec6f394b39fc09e8e085c",
+        "partial": 241500,
+        "first": 158461,
+        "mean": 3.5215093167701865
+      },
+      {
+        "sha": "2c405c4a9f8887d7c5a1dfbfdfafd62778213e6c70fc5a8d896dededc2588a40",
+        "partial": 241500,
+        "first": 158636,
+        "mean": 3.52184265010352
+      },
+      {
+        "sha": "6599de3c235e1aa903663b2a336cd470231c5f752d792b187d8df7ba21275b6e",
+        "partial": 241500,
+        "first": 158461,
+        "mean": 3.526592132505176
+      },
+      {
+        "sha": "732ac0087cbd9d3806dc23ccfe45ecaad40eebe8134e9b6e06b1f4555e5c95db",
+        "partial": 241500,
+        "first": 158600,
+        "mean": 3.5243850931677017
+      },
+      {
+        "sha": "a7f6ee1d04910246655aa0d8808240f6ea3e20e592b2d54ac456c952e5d15be3",
+        "partial": 241500,
+        "first": 158814,
+        "mean": 3.524925465838509
+      },
+      {
+        "sha": "70228686ccb11a22cc95446f6d12bdbd7c0eca97b88dbd53fcb0f668f8840b90",
+        "partial": 241500,
+        "first": 158452,
+        "mean": 3.5268923395445135
+      },
+      {
+        "sha": "b649a6f456824da56c3757de5c95c626402505273d2e409f095d8f79734f249d",
+        "partial": 241500,
+        "first": 158553,
+        "mean": 3.525697722567288
+      },
+      {
+        "sha": "ad30738aabcf8cccbcd64a5dbfa04af7dbd0e81d68313b74648a868878e7288e",
+        "partial": 241500,
+        "first": 158571,
+        "mean": 3.5246273291925467
+      },
+      {
+        "sha": "a88cc55b4d8f9a8f255b6c489e113f8a9500f0a9d1a0e0944f7f4630f9f3ebd8",
+        "partial": 241500,
+        "first": 158774,
+        "mean": 3.524457556935818
+      },
+      {
+        "sha": "e5a92b70e7abaec477d8465b41d27ec3d91b539704db11aaa7f4155a5c841bb0",
+        "partial": 241500,
+        "first": 158501,
+        "mean": 3.5287867494824017
+      },
+      {
+        "sha": "17513eefba0689cdb880d6f028c850c3a4e312866dce159edad6f1d9d402a584",
+        "partial": 241500,
+        "first": 158751,
+        "mean": 3.522871635610766
+      }
+    ],
+    "F": [
+      {
+        "sha": "da898a4ec835a56efd9562fb82525ba594d687325668ed439676139dbec83d6e",
+        "partial": 241741,
+        "first": 158584,
+        "mean": 3.5261407867494823
+      },
+      {
+        "sha": "0b886a1953b9a27b92e505605d04cfdc66626fbdac900e022c8b2d50fc2a24bb",
+        "partial": 241259,
+        "first": 159105,
+        "mean": 3.5236915113871636
+      },
+      {
+        "sha": "1d8fb50413c716bd7e28a501ce78295fc6f435f649eaab1473ee4f047dd6c671",
+        "partial": 241526,
+        "first": 158618,
+        "mean": 3.5222857142857142
+      },
+      {
+        "sha": "ed4ac5bd8073e0b713c57c0a3b91462b3a6399be0dd512e3ede5d18022223009",
+        "partial": 241474,
+        "first": 158589,
+        "mean": 3.525975155279503
+      },
+      {
+        "sha": "d2db10322f645dc98c77fe1bc803d84029c17e9e0b84ea80bf7fccf8472d920a",
+        "partial": 241477,
+        "first": 158606,
+        "mean": 3.5239937888198756
+      },
+      {
+        "sha": "3f868140e5b19868c19387c353bb410883e0024d0719af3a89117b7c8da6f1a7",
+        "partial": 241523,
+        "first": 158740,
+        "mean": 3.5194037267080747
+      },
+      {
+        "sha": "87cbfbff8bdb97852f9e8133cd1f34ae9d4b6442a4989c31bb16df8d85349c27",
+        "partial": 241710,
+        "first": 158328,
+        "mean": 3.527120082815735
+      },
+      {
+        "sha": "b8c24e0edee4487c875addb22a9f6cca6c3ccf066b503b9f7be00e2c09988088",
+        "partial": 241290,
+        "first": 158769,
+        "mean": 3.5213146997929607
+      },
+      {
+        "sha": "c14bae6125712c29bde14b89e0fd5cbe29383ff2cb0c00e5973aeefcce95e561",
+        "partial": 241751,
+        "first": 158637,
+        "mean": 3.5215734989648033
+      },
+      {
+        "sha": "428c84082f21b714ed063cfa81012045b5d9a62c35882c2c0311c227b40a15e9",
+        "partial": 241249,
+        "first": 158777,
+        "mean": 3.527737060041408
+      },
+      {
+        "sha": "a7f6b821d01efed28e29a0a0f167cbdf5a50e93d0338cfdb1f642a417263c0b3",
+        "partial": 241341,
+        "first": 158734,
+        "mean": 3.5260186335403727
+      },
+      {
+        "sha": "58ff8b0d7eb946e01bd7be5451404f3038f27673f11aefd922c68dcd66035d94",
+        "partial": 241659,
+        "first": 158271,
+        "mean": 3.5265714285714287
+      },
+      {
+        "sha": "ac3470c42232dd68331719c3a7ff6fa8135a359fa5c120c9785ebf6c6a13a850",
+        "partial": 241429,
+        "first": 158970,
+        "mean": 3.5170993788819875
+      },
+      {
+        "sha": "e3ecbaaf42bb5e2782980f9d27ecb3b6df50e29537eeed84d51beec88c3f7143",
+        "partial": 241571,
+        "first": 158375,
+        "mean": 3.5319855072463766
+      },
+      {
+        "sha": "b8d1ccdab3798566a73d3af873c91434f7b505eeb4840f5dfc71a2d252150ea3",
+        "partial": 241562,
+        "first": 158712,
+        "mean": 3.5196894409937887
+      },
+      {
+        "sha": "2724975ef86b21a04a61b8c8c5af1fb5b1def7c788d09b7a88190a7679ac2943",
+        "partial": 241438,
+        "first": 158540,
+        "mean": 3.5319689440993787
+      }
+    ],
+    "D": [
+      {
+        "sha": "49e59342d2fe9589c869a4c7e34ba611af54c5735416ebd539937ac5b1de2e22",
+        "partial": 386400,
+        "first": 219590,
+        "mean": 2.7096521739130437
+      },
+      {
+        "sha": "775ce58d887236a01aaf3280bcea6e52a50a280b98e40844c9199f172040b2da",
+        "partial": 386400,
+        "first": 218978,
+        "mean": 2.7095403726708076
+      },
+      {
+        "sha": "42add9a117c4fae55d018d9ecdca7e54e7768459ef7e2f6447c0053e86fc4d76",
+        "partial": 386400,
+        "first": 218896,
+        "mean": 2.711351966873706
+      },
+      {
+        "sha": "f69e35b48b43d38b8a04d2486f68d5079b9fbde6d5bf06e1a4df8e2c0d6535d0",
+        "partial": 386400,
+        "first": 219270,
+        "mean": 2.707592132505176
+      },
+      {
+        "sha": "a19aa81bdbe542e24e50b879a58adbf8ae2f50024c560f07f6aa3053bfa8259a",
+        "partial": 386400,
+        "first": 219440,
+        "mean": 2.706169772256729
+      },
+      {
+        "sha": "78b0a8e054f8f02d52ee2a541557704f3c47085edffea2b6479da26823e9d426",
+        "partial": 386400,
+        "first": 218833,
+        "mean": 2.7077536231884056
+      },
+      {
+        "sha": "99fb53c7d583120c7ab6f48f03636ee27ab38068acb84fdcc128a2ac1d3a9abe",
+        "partial": 386400,
+        "first": 219279,
+        "mean": 2.711521739130435
+      },
+      {
+        "sha": "5fb0b87f1babb89d21d7e390dc0e2f5e2d5d9f6ff5161a4e95c92933e12beb64",
+        "partial": 386400,
+        "first": 219030,
+        "mean": 2.7117184265010352
+      },
+      {
+        "sha": "3d7eae73be3bf7be746436eedbcb037964905885b517531a99a1ed887f2b6de8",
+        "partial": 386400,
+        "first": 219492,
+        "mean": 2.709424430641822
+      },
+      {
+        "sha": "e87a3401cd08f8f4607f5e0784eaf35f0c41433b9f1aeb5c51fea9d20804be90",
+        "partial": 386400,
+        "first": 219467,
+        "mean": 2.7087060041407867
+      },
+      {
+        "sha": "684f10bd7c65808f5ece3eed07e4a0aa1806df4deef5535567414760b7187239",
+        "partial": 386400,
+        "first": 219416,
+        "mean": 2.7093478260869563
+      },
+      {
+        "sha": "554b0ac394ed1147095169f5673fe83235925963026ccc6f2f3af0f1f1ba6b80",
+        "partial": 386400,
+        "first": 219106,
+        "mean": 2.7082463768115943
+      },
+      {
+        "sha": "2103f7343dc214ef5b7beefba6316ad0c056c82b5f1a07fd5dae6afd264230d8",
+        "partial": 386400,
+        "first": 219002,
+        "mean": 2.709414078674948
+      },
+      {
+        "sha": "8830fb8858b653e4167b2bcad786f1f27672c90aef6ebd835f1a9c1af0ba8353",
+        "partial": 386400,
+        "first": 219184,
+        "mean": 2.708209109730849
+      },
+      {
+        "sha": "e7428e115e0a1bbaeaa060cc1d836cc707f69c9b0663bf7822ceee3034459509",
+        "partial": 386400,
+        "first": 219287,
+        "mean": 2.7116107660455486
+      },
+      {
+        "sha": "b6614d0ac39a7677837f1c353a7c19b80be834ab0c9f42235438727172514982",
+        "partial": 386400,
+        "first": 219184,
+        "mean": 2.707927536231884
+      }
+    ],
+    "E": [
+      {
+        "sha": "ffed6f8294f2e008b2344df3fd8a91e13bcc4794804271284cef70154d49b9e0",
+        "partial": 235176,
+        "first": 138031,
+        "mean": 2.8499316770186334
+      },
+      {
+        "sha": "5f0e0b536512cf4e86b115500b74fad85b511fbacd14e2be60e26fb91035cde3",
+        "partial": 235475,
+        "first": 138091,
+        "mean": 2.8501407867494826
+      },
+      {
+        "sha": "46e2a1d0a9699646fafff493abf57984ecc26a398c885deb2a5f8c8619f92f7f",
+        "partial": 235226,
+        "first": 138205,
+        "mean": 2.8497577639751555
+      },
+      {
+        "sha": "1e063d465ffae80b887281fe42ebb8ae20707a8e7632133c4f42637b4ea98eb9",
+        "partial": 235291,
+        "first": 138211,
+        "mean": 2.848946169772257
+      },
+      {
+        "sha": "9d8f83fe627c56577a1b23fb9b8bf350e79e1baf024afb559bdb6634ae5a254e",
+        "partial": 235204,
+        "first": 138057,
+        "mean": 2.85191718426501
+      },
+      {
+        "sha": "5ef81ac90ee5ae96132ce14a04c790536b67d8081132579464acd4eba20f35d8",
+        "partial": 235048,
+        "first": 138180,
+        "mean": 2.8503229813664595
+      },
+      {
+        "sha": "a1e50e221f33b0b3fbc1f333ce856e0411435cb5c21a917f08a7f5b805367606",
+        "partial": 235386,
+        "first": 138086,
+        "mean": 2.848801242236025
+      },
+      {
+        "sha": "1720afeda4ba309c030caf79319eaf8480966ef35ea34fe3e63e86f2d81c7d5a",
+        "partial": 235503,
+        "first": 137981,
+        "mean": 2.8486107660455486
+      },
+      {
+        "sha": "b91f43b4ab7e39952f08d31d0332069dbea7adaad655f341d6f1c38599382990",
+        "partial": 235338,
+        "first": 138033,
+        "mean": 2.852080745341615
+      },
+      {
+        "sha": "0d4d63ed065794c32c51f9ead3125dff79b93f745e1413d5c773644bbf14fe9c",
+        "partial": 235226,
+        "first": 138196,
+        "mean": 2.848968944099379
+      },
+      {
+        "sha": "4b7534901fe63a6449dfdbe209e9addd620cabf5ae53360487d47f139271f2e1",
+        "partial": 235353,
+        "first": 138175,
+        "mean": 2.850525879917184
+      },
+      {
+        "sha": "63a1b61a492c6bf3978a9b60751dd61b3b395f3607b22cbfdffbb9a623eaf2c9",
+        "partial": 235235,
+        "first": 137992,
+        "mean": 2.85168115942029
+      },
+      {
+        "sha": "46d2e8ec687b6e7a862c55f353880b49e649e49af251d1f21c69904b81620749",
+        "partial": 235613,
+        "first": 138170,
+        "mean": 2.8472753623188405
+      },
+      {
+        "sha": "62866b4503c4146c6dda80bb79ec09434688bbb3c1ad74e9add90c552e232bdc",
+        "partial": 235498,
+        "first": 138109,
+        "mean": 2.8491614906832297
+      },
+      {
+        "sha": "f3284402344114701851e2d4e069079f5408afe5de4e61f70cbda423102f3f8f",
+        "partial": 235492,
+        "first": 138268,
+        "mean": 2.8484037267080744
+      },
+      {
+        "sha": "01c38be29001806a73bbba669b8d9feccba9354c81659db662295118c972e909",
+        "partial": 235427,
+        "first": 138106,
+        "mean": 2.84975983436853
+      }
+    ]
+  },
+  "singletons": 69132,
+  "unique": 690000,
+  "plan": "2e2b838516f72a350fd88010769d0d19cdcfd2ca96e1217c2d7587538670cd48"
+}

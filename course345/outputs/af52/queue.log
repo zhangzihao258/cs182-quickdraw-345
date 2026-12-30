@@ -1,0 +1,83 @@
+2026-12-30 14:10:18 queue 11452 [('transformer', 'B'), ('resnet18', 'B'), ('transformer', 'A'), ('resnet18', 'A'), ('transformer', 'C'), ('resnet18', 'C'), ('transformer', 'F'), ('resnet18', 'F'), ('transformer', 'D'), ('resnet18', 'D'), ('transformer', 'E'), ('resnet18', 'E'), ('transformer', 'B_no_number'), ('transformer', 'B_no_heading'), ('transformer', 'B_no_both'), ('transformer', 'B_permute'), ('resnet18', 'B_ink'), ('resnet18', 'B_order'), ('resnet18', 'B_heading'), ('resnet18', 'B_both')]
+2026-12-30 14:10:18 load 99 11056 15.91 [99]
+2026-12-30 14:10:58 load 99 15872 15.91 [99, 99]
+2026-12-30 14:11:38 load 100 15888 15.88 [99, 99, 100]
+2026-12-30 14:12:18 load 100 15888 15.88 [99, 100, 100]
+2026-12-30 14:12:57 queue 12242 [('transformer', 'B'), ('resnet18', 'B'), ('transformer', 'A'), ('resnet18', 'A'), ('transformer', 'C'), ('resnet18', 'C'), ('transformer', 'F'), ('resnet18', 'F'), ('transformer', 'D'), ('resnet18', 'D'), ('transformer', 'E'), ('resnet18', 'E'), ('transformer', 'B_no_number'), ('transformer', 'B_no_heading'), ('transformer', 'B_no_both'), ('transformer', 'B_permute'), ('resnet18', 'B_ink'), ('resnet18', 'B_order'), ('resnet18', 'B_heading'), ('resnet18', 'B_both')]
+2026-12-30 14:12:57 load 100 15890 15.87 [100]
+2026-12-30 14:12:57 start transformer B 0
+2026-12-30 14:13:10 done transformer B 0
+2026-12-30 14:13:10 load 99 15890 15.85 [99]
+2026-12-30 14:13:10 start resnet18 B 0
+2026-12-30 14:13:35 done resnet18 B 0
+2026-12-30 14:13:35 load 100 15890 15.73 [100]
+2026-12-30 14:13:35 start transformer A 0
+2026-12-30 14:13:48 done transformer A 0
+2026-12-30 14:13:48 load 100 15890 15.72 [100]
+2026-12-30 14:13:48 start resnet18 A 0
+2026-12-30 14:14:12 done resnet18 A 0
+2026-12-30 14:14:12 load 100 15890 15.58 [100]
+2026-12-30 14:14:12 start transformer C 0
+2026-12-30 14:14:25 done transformer C 0
+2026-12-30 14:14:25 load 100 15890 15.57 [100]
+2026-12-30 14:14:25 start resnet18 C 0
+2026-12-30 14:14:49 done resnet18 C 0
+2026-12-30 14:14:49 load 100 15890 15.43 [100]
+2026-12-30 14:14:49 start transformer F 0
+2026-12-30 14:15:03 done transformer F 0
+2026-12-30 14:15:03 load 100 15890 15.42 [100]
+2026-12-30 14:15:03 start resnet18 F 0
+2026-12-30 14:15:27 done resnet18 F 0
+2026-12-30 14:15:27 load 99 15890 15.29 [99]
+2026-12-30 14:15:27 start transformer D 0
+2026-12-30 14:15:40 done transformer D 0
+2026-12-30 14:15:40 load 100 15890 15.28 [100]
+2026-12-30 14:15:40 start resnet18 D 0
+2026-12-30 14:16:04 done resnet18 D 0
+2026-12-30 14:16:04 load 100 15890 15.15 [100]
+2026-12-30 14:16:04 start transformer E 0
+2026-12-30 14:16:17 done transformer E 0
+2026-12-30 14:16:17 load 100 15890 15.14 [100]
+2026-12-30 14:16:17 start resnet18 E 0
+2026-12-30 14:16:41 done resnet18 E 0
+2026-12-30 14:16:41 load 99 15890 15.01 [99]
+2026-12-30 14:16:41 start transformer B_no_number 0
+2026-12-30 14:16:54 done transformer B_no_number 0
+2026-12-30 14:16:54 load 99 15890 14.99 [99]
+2026-12-30 14:16:54 start transformer B_no_heading 0
+2026-12-30 14:17:07 done transformer B_no_heading 0
+2026-12-30 14:17:07 load 99 15890 14.98 [99]
+2026-12-30 14:17:07 start transformer B_no_both 0
+2026-12-30 14:17:20 done transformer B_no_both 0
+2026-12-30 14:17:20 load 99 15890 14.85 [99]
+2026-12-30 14:17:20 start transformer B_permute 0
+2026-12-30 14:17:33 done transformer B_permute 0
+2026-12-30 14:17:33 load 99 15890 14.96 [99]
+2026-12-30 14:17:33 start resnet18 B_ink 0
+2026-12-30 14:17:57 done resnet18 B_ink 0
+2026-12-30 14:17:57 load 100 15890 14.83 [100]
+2026-12-30 14:17:57 start resnet18 B_order 0
+2026-12-30 14:19:28 queue 14475 [('transformer', 'B'), ('resnet18', 'B'), ('transformer', 'A'), ('resnet18', 'A'), ('transformer', 'C'), ('resnet18', 'C'), ('transformer', 'F'), ('resnet18', 'F'), ('transformer', 'D'), ('resnet18', 'D'), ('transformer', 'E'), ('resnet18', 'E'), ('transformer', 'B_no_number'), ('transformer', 'B_no_heading'), ('transformer', 'B_no_both'), ('transformer', 'B_permute'), ('resnet18', 'B_ink'), ('resnet18', 'B_order'), ('resnet18', 'B_heading'), ('resnet18', 'B_both')]
+2026-12-30 14:19:28 load 100 13740 13.84 [100]
+2026-12-30 14:19:28 start resnet18 B_ink 0
+2026-12-30 14:19:52 done resnet18 B_ink 0
+2026-12-30 14:19:52 load 99 14064 13.71 [99]
+2026-12-30 14:19:52 start resnet18 B_order 0
+2026-12-30 14:20:16 done resnet18 B_order 0
+2026-12-30 14:20:16 load 99 14064 13.57 [99]
+2026-12-30 14:20:16 start resnet18 B_heading 0
+2026-12-30 14:20:40 done resnet18 B_heading 0
+2026-12-30 14:20:41 load 100 14064 13.42 [100]
+2026-12-30 14:20:41 start resnet18 B_both 0
+2026-12-30 14:21:04 done resnet18 B_both 0
+2026-12-30 14:21:04 load 99 14064 13.23 [99]
+2026-12-30 14:21:04 start transformer B 1
+2026-12-30 14:30:29 done transformer B 1
+2026-12-30 14:30:30 load 99 13744 13.15 [99]
+2026-12-30 14:30:30 start resnet18 B 1
+2026-12-30 15:13:51 done resnet18 B 1
+2026-12-30 15:13:51 load 99 12279 13.5 [99]
+2026-12-30 15:13:51 start transformer A 1
+2026-12-30 15:20:18 done transformer A 1
+2026-12-30 15:20:18 load 98 12279 13.5 [98]
+2026-12-30 15:20:18 start resnet18 A 1

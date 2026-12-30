@@ -110,3 +110,69 @@ Wed Dec 30 12:01:35 2026 62 2931 18 0
 Wed Dec 30 12:02:35 2026 37 2931 18 0
 matched displacement checks passed
 Wed Dec 30 12:57:30 2026 0 0 18 1
+Wed Dec 30 12:57:45 2026 0 0 18 2
+Wed Dec 30 12:58:00 2026 0 0 18 3
+Wed Dec 30 12:58:00 2026 start train grouped
+Wed Dec 30 12:59:22 2026 done train grouped
+Wed Dec 30 12:59:22 2026 36 0 18 0
+Wed Dec 30 13:00:22 2026 0 0 18 1
+Wed Dec 30 13:00:37 2026 0 0 18 2
+Wed Dec 30 13:00:52 2026 0 0 18 3
+Wed Dec 30 13:00:52 2026 start val grouped
+Wed Dec 30 13:00:57 2026 done val grouped
+Wed Dec 30 13:00:57 2026 14 0 18 1
+Wed Dec 30 13:01:12 2026 0 0 18 2
+Wed Dec 30 13:01:27 2026 0 0 18 3
+Wed Dec 30 13:01:27 2026 start train mix
+Wed Dec 30 13:02:49 2026 done train mix
+Wed Dec 30 13:02:49 2026 25 0 18 1
+Wed Dec 30 13:03:04 2026 0 0 18 2
+Wed Dec 30 13:03:19 2026 0 0 18 3
+Wed Dec 30 13:03:19 2026 start val mix
+Wed Dec 30 13:03:24 2026 done val mix
+Wed Dec 30 13:03:24 2026 12 0 18 1
+Wed Dec 30 13:03:39 2026 0 0 18 2
+Wed Dec 30 13:03:55 2026 0 0 18 3
+Wed Dec 30 13:03:55 2026 start train short
+Wed Dec 30 13:05:17 2026 done train short
+Wed Dec 30 13:05:17 2026 36 0 18 0
+Wed Dec 30 13:06:17 2026 0 0 18 1
+Wed Dec 30 13:06:32 2026 0 0 18 2
+Wed Dec 30 13:06:47 2026 0 0 18 3
+Wed Dec 30 13:06:47 2026 start val short
+Wed Dec 30 13:06:52 2026 done val short
+Wed Dec 30 13:06:52 2026 14 0 18 1
+Wed Dec 30 13:07:07 2026 0 0 18 2
+Wed Dec 30 13:07:22 2026 0 0 18 3
+Wed Dec 30 13:07:22 2026 start train long
+Wed Dec 30 13:08:54 2026 done train long
+Wed Dec 30 13:08:54 2026 60 697 18 0
+Wed Dec 30 13:09:54 2026 37 3243 18 0
+Wed Dec 30 13:10:54 2026 40 3239 18 0
+Wed Dec 30 13:11:54 2026 26 1719 18 1
+Wed Dec 30 13:12:09 2026 0 0 18 2
+Wed Dec 30 13:12:24 2026 0 433 18 3
+Wed Dec 30 13:12:24 2026 start val long
+Wed Dec 30 13:12:30 2026 done val long
+Wed Dec 30 13:12:30 2026 0 531 18 1
+Wed Dec 30 13:12:45 2026 0 531 18 2
+Wed Dec 30 13:13:00 2026 0 1963 18 3
+Wed Dec 30 13:13:00 2026 start test grouped
+Wed Dec 30 13:13:05 2026 done test grouped
+Wed Dec 30 13:13:05 2026 14 531 18 1
+Wed Dec 30 13:13:20 2026 0 531 18 2
+Wed Dec 30 13:13:35 2026 0 531 18 3
+Wed Dec 30 13:13:35 2026 start test mix
+Wed Dec 30 13:13:42 2026 done test mix
+Wed Dec 30 13:13:42 2026 47 3053 18 0
+Wed Dec 30 13:14:42 2026 0 0 18 1
+Wed Dec 30 13:14:57 2026 0 0 18 2
+Wed Dec 30 13:15:12 2026 0 0 18 3
+Wed Dec 30 13:15:12 2026 start test short
+Wed Dec 30 13:15:17 2026 done test short
+Wed Dec 30 13:15:17 2026 0 0 18 1
+Wed Dec 30 13:15:32 2026 0 0 18 2
+Wed Dec 30 13:15:47 2026 0 0 18 3
+Wed Dec 30 13:15:47 2026 start test long
+Wed Dec 30 13:15:52 2026 done test long
+Wed Dec 30 13:15:52 2026 all done

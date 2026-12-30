@@ -1,0 +1,8 @@
+{
+  "seen": 3360,
+  "sig": "a7f6a5e9ec7bf6976cf3c782cb975aab48452e8ec6ffa281f71420c07ef08dea",
+  "elapsed": 9.329448461532593,
+  "losses": 20171.8984375,
+  "steps": 12,
+  "mean_loss": 6.003541201636905
+}

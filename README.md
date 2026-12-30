@@ -14,15 +14,24 @@
 
 ---
 
-## 1. 给组员的快速入口（做 Pre / 写 Report 先看这 5 个文件）
+## 1. 给组员的快速入口（做 Pre / 写 Report / 接管实验先看这 6 个文件）
 
 | 用途 | 文件路径 | 说明 |
 |---|---|---|
-| **课堂 Pre 矢量 PPT（可直接编辑）** | [`presentation/CS182-QuickDraw-345-Pre.pptx`](presentation/CS182-QuickDraw-345-Pre.pptx) | **11 页**极简学术风格（含双线整合、4 架构通用预处理、Bonus 1/2 盲测、流式 EOF 条件级联、强基线审计与十大反例）；100% PowerPoint 原生矢量 |
-| **双线整合总报告（强烈推荐先读）** | [`course345/docs/unified_report.md`](course345/docs/unified_report.md) | 汇总 `drift32`（通用轨迹预处理/独立盲测）与 Codex `Round 30–49`（外部预训练对照/强线性基线/同节奏风险审计/EOF 级联），附冷水四问与十大反例 |
-| **交互式总览网页（浏览器打开）** | [`presentation/CS182-QuickDraw-345-进度汇报.html`](presentation/CS182-QuickDraw-345-进度汇报.html) | 6 页离线单文件交互汇报，含 13 阶梯切换柱状图、双轨数据与诚实反例 |
-| **零门槛通俗讲稿（答辩速查）** | [`presentation/CS182-QuickDraw-345-自读通俗讲稿.md`](presentation/CS182-QuickDraw-345-自读通俗讲稿.md) | 用大白话讲清全部模型、两轨口径区分与答辩高频追问 |
-| **两条原始深度记录** | [`course345/docs/drift32_report.md`](course345/docs/drift32_report.md) · [`course345/docs/持续实验.md`](course345/docs/持续实验.md) | 分别对应 99 份 `drift32` 冻结 JSON 溯源与 Round 30–49 逐轮因果/反事实审计 |
+| **🔥 最新主线纠偏与时序早停总报告（最先读）** | [`course345/docs/temporal51_report.md`](course345/docs/temporal51_report.md) | 回归纯课程 345 类零外部预训练：**固定置信度主评价标准（含温度校准）**、`128px 3 通道时序笔序 ResNet-18`、`1D-TCN`、`2-Layer LSTM`、`笔画增量 GRU`、`Causal_GRU/LSTM/TCN/Transformer` 真时序停手家族与**早停策略多架构融合（`StopEns`）** |
+| **双代理零重复协作分工说明** | [`course345/docs/ANTIGRAVITY_CODEX_SYNC.md`](course345/docs/ANTIGRAVITY_CODEX_SYNC.md) | 明确 Antigravity 与 Codex 互不重叠的目录、实验边界与统一固定置信度指标口径 |
+| **原题必交图：345 类早猜难度 & 真实案例** | [`fig5`](course345/outputs/temporal51/fig5_class_early_difficulty.png) · [`fig6`](course345/outputs/temporal51/fig6_early_prediction_cases.png) | Top-15 易/难早猜类别与混淆对 + 6 组真实测试草图逐笔演进（有效早猜 vs 置信度早错/等待救回） |
+| **课堂 Pre 矢量 PPT（可直接编辑）** | [`presentation/CS182-QuickDraw-345-Pre.pptx`](presentation/CS182-QuickDraw-345-Pre.pptx) | **11 页**极简学术风格（100% PowerPoint 原生可编辑矢量，后续随 Wave-2 完训继续刷新） |
+| **双线整合总报告（含 Track B 参照）** | [`course345/docs/unified_report.md`](course345/docs/unified_report.md) | 汇总 `drift32` 与 Codex `Round 30–49`（外部预训练对照/强线性基线/同节奏风险审计/EOF 级联），附冷水四问与十大反例 |
+| **交互式网页汇报 & 通俗自读讲稿** | [`进度汇报.html`](presentation/CS182-QuickDraw-345-进度汇报.html) · [`自读通俗讲稿.md`](presentation/CS182-QuickDraw-345-自读通俗讲稿.md) | 6 页离线单文件交互汇报 + 大白话答辩高频追问速查 |
+
+---
+
+## 1.5 最新主线纠偏核心突破（`temporal51` · 全部纯课程零外部预训练，103,500 冻结测试集）
+
+- **128px 3 通道时序笔序 `ResNet-18`（累计轮廓 + 相对笔序渐变 + 最新一笔高亮）**：严格单变量相对纯灰度 `r18_combo` 完整图 **`79.66% (+0.53 pp)`**、前 3 笔 **`63.13% (+0.72 pp)`**；在固定置信度 `τ=0.80` 且校准温度完全一致（`T=1.05`）下实现**停笔更早（`3.61` vs `3.65` 笔）+ 成功率更高（`75.84%` vs `75.38%`）**双赢！
+- **补齐纯时序坐标分类家族（24 轮从零）**：**`1D-TCN`（`79.02%` / `k3 62.24%` / `±8 偏滑 49.72%`）**、**`2-Layer Causal-LSTM`（`78.35%` / `k3 61.43%`）**、**`Stroke-Level Causal-GRU`（`77.48%` / `k3 60.78%`）**全部在 `k3` 击败同轮 `2-Layer GRU (60.20%)`；零视觉纯坐标 3M 融合（`Coord + 1D-TCN + Stroke-GRU`）达 **`81.84%`**（`τ=0.80`: `78.74% @ 3.78 笔`，完美校准 `T=1.00`）。
+- **真·时序早停家族 & 早停策略多架构融合（`StopEns`，全部 `0.0` 因果误差）**：`Causal_GRU / Causal_LSTM / Causal_TCN / Causal_Transformer` 4/4 稳超静态 `Wait_MLP` 与 `Mori` 强基线；早停策略融合 `StopEns_RNN / Temp4 / All6` 在 `Pure-8M` 上将 `k=3` 推至 **`71.51%`**（纯课程在线新高），并在对齐 `τ=0.80` 同等平均笔数下比固定置信度净高 **`+1.35 ~ +1.95 pp`**（单模 `76.03% → 77.98%`、Pure-5M `80.97% → 82.41%`、Pure-8M `81.33% → 82.68%`）。
 
 ---
 

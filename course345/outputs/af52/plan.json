@@ -1,0 +1,100 @@
+{
+  "seed": 52,
+  "epochs": 16,
+  "batch": 280,
+  "updates": 27600,
+  "jobs": [
+    [
+      "transformer",
+      "B"
+    ],
+    [
+      "resnet18",
+      "B"
+    ],
+    [
+      "transformer",
+      "A"
+    ],
+    [
+      "resnet18",
+      "A"
+    ],
+    [
+      "transformer",
+      "C"
+    ],
+    [
+      "resnet18",
+      "C"
+    ],
+    [
+      "transformer",
+      "F"
+    ],
+    [
+      "resnet18",
+      "F"
+    ],
+    [
+      "transformer",
+      "D"
+    ],
+    [
+      "resnet18",
+      "D"
+    ],
+    [
+      "transformer",
+      "E"
+    ],
+    [
+      "resnet18",
+      "E"
+    ],
+    [
+      "transformer",
+      "B_no_number"
+    ],
+    [
+      "transformer",
+      "B_no_heading"
+    ],
+    [
+      "transformer",
+      "B_no_both"
+    ],
+    [
+      "transformer",
+      "B_permute"
+    ],
+    [
+      "resnet18",
+      "B_ink"
+    ],
+    [
+      "resnet18",
+      "B_order"
+    ],
+    [
+      "resnet18",
+      "B_heading"
+    ],
+    [
+      "resnet18",
+      "B_both"
+    ]
+  ],
+  "budget": "483000 visible presentations per equivalent epoch, scratch, final epoch only, no early selection. Equal CE per view.",
+  "sampler": {
+    "A": "full",
+    "B": "0.4 full, else uniform incl last",
+    "C": "exact 50% strictly partial overall, singletons always full; matched C and F pairs",
+    "D": "exact 80% strictly partial overall, singletons always full",
+    "E": "six equally sized slots 1,2,3,4,5,full clipped to actual length",
+    "F": "same multiset as C per 2 epochs; both views in one update, singleton repeated"
+  },
+  "validation": "3042 permutation within class, 150 history fitting, 80 diagnostics, last 70 for fixed stage-wise calibration. q=0.80 inclusive. No test adjustment.",
+  "primary": "16 epochs, calibrated 0.8, top1, mean observed strokes, early and correct, coverage, fixed three, full. C vs F grouping; B anchor. History heads only change confidence.",
+  "code": "092d29cfb32f84a90dabd9ac6990da1d0447ef4adf98fcdae83f3ac6bfbfdbe2"
+}

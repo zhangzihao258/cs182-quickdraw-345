@@ -1,0 +1,678 @@
+{
+  "total_classes": 345,
+  "mean_k1": 0.23485024154589373,
+  "mean_k3": 0.585632850241546,
+  "mean_full": 0.7463091787439614,
+  "easiest_early_top15": [
+    {
+      "name": "line",
+      "k1": 0.84,
+      "k3": 0.8,
+      "full": 0.7966666666666666,
+      "wrong": "lollipop",
+      "count": 12,
+      "jump_k1_full": -0.043333333333333335,
+      "jump_k3_full": -0.0033333333333334103
+    },
+    {
+      "name": "star",
+      "k1": 0.8266666666666667,
+      "k3": 0.9433333333333334,
+      "full": 0.9733333333333334,
+      "wrong": "snowflake",
+      "count": 4,
+      "jump_k1_full": 0.14666666666666672,
+      "jump_k3_full": 0.030000000000000027
+    },
+    {
+      "name": "stairs",
+      "k1": 0.81,
+      "k3": 0.87,
+      "full": 0.91,
+      "wrong": "bench",
+      "count": 7,
+      "jump_k1_full": 0.09999999999999998,
+      "jump_k3_full": 0.040000000000000036
+    },
+    {
+      "name": "triangle",
+      "k1": 0.7833333333333333,
+      "k3": 0.8666666666666667,
+      "full": 0.87,
+      "wrong": "tent",
+      "count": 16,
+      "jump_k1_full": 0.08666666666666667,
+      "jump_k3_full": 0.0033333333333332993
+    },
+    {
+      "name": "zigzag",
+      "k1": 0.7766666666666666,
+      "k3": 0.7866666666666666,
+      "full": 0.79,
+      "wrong": "lightning",
+      "count": 23,
+      "jump_k1_full": 0.01333333333333342,
+      "jump_k3_full": 0.0033333333333334103
+    },
+    {
+      "name": "ear",
+      "k1": 0.7533333333333333,
+      "k3": 0.79,
+      "full": 0.8033333333333333,
+      "wrong": "moon",
+      "count": 4,
+      "jump_k1_full": 0.050000000000000044,
+      "jump_k3_full": 0.013333333333333308
+    },
+    {
+      "name": "tooth",
+      "k1": 0.75,
+      "k3": 0.84,
+      "full": 0.8466666666666667,
+      "wrong": "bat",
+      "count": 5,
+      "jump_k1_full": 0.09666666666666668,
+      "jump_k3_full": 0.00666666666666671
+    },
+    {
+      "name": "hand",
+      "k1": 0.72,
+      "k3": 0.84,
+      "full": 0.8566666666666667,
+      "wrong": "bush",
+      "count": 8,
+      "jump_k1_full": 0.13666666666666671,
+      "jump_k3_full": 0.01666666666666672
+    },
+    {
+      "name": "lightning",
+      "k1": 0.71,
+      "k3": 0.8666666666666667,
+      "full": 0.8633333333333333,
+      "wrong": "zigzag",
+      "count": 12,
+      "jump_k1_full": 0.15333333333333332,
+      "jump_k3_full": -0.0033333333333334103
+    },
+    {
+      "name": "boomerang",
+      "k1": 0.71,
+      "k3": 0.7433333333333333,
+      "full": 0.7433333333333333,
+      "wrong": "moon",
+      "count": 7,
+      "jump_k1_full": 0.033333333333333326,
+      "jump_k3_full": 0.0
+    },
+    {
+      "name": "cloud",
+      "k1": 0.7066666666666667,
+      "k3": 0.7566666666666667,
+      "full": 0.7633333333333333,
+      "wrong": "bush",
+      "count": 35,
+      "jump_k1_full": 0.05666666666666664,
+      "jump_k3_full": 0.006666666666666599
+    },
+    {
+      "name": "paper clip",
+      "k1": 0.7033333333333334,
+      "k3": 0.75,
+      "full": 0.7466666666666667,
+      "wrong": "flip flops",
+      "count": 9,
+      "jump_k1_full": 0.043333333333333335,
+      "jump_k3_full": -0.0033333333333332993
+    },
+    {
+      "name": "mountain",
+      "k1": 0.6933333333333334,
+      "k3": 0.7966666666666666,
+      "full": 0.79,
+      "wrong": "zigzag",
+      "count": 9,
+      "jump_k1_full": 0.09666666666666668,
+      "jump_k3_full": -0.006666666666666599
+    },
+    {
+      "name": "t-shirt",
+      "k1": 0.67,
+      "k3": 0.8333333333333334,
+      "full": 0.86,
+      "wrong": "sweater",
+      "count": 24,
+      "jump_k1_full": 0.18999999999999995,
+      "jump_k3_full": 0.026666666666666616
+    },
+    {
+      "name": "rainbow",
+      "k1": 0.6566666666666666,
+      "k3": 0.8266666666666667,
+      "full": 0.8566666666666667,
+      "wrong": "headphones",
+      "count": 9,
+      "jump_k1_full": 0.20000000000000007,
+      "jump_k3_full": 0.030000000000000027
+    }
+  ],
+  "hardest_early_top15": [
+    {
+      "name": "tiger",
+      "k1": 0.03333333333333333,
+      "k3": 0.11666666666666667,
+      "full": 0.5333333333333333,
+      "wrong": "dog",
+      "count": 24,
+      "jump_k1_full": 0.5,
+      "jump_k3_full": 0.41666666666666663
+    },
+    {
+      "name": "bear",
+      "k1": 0.08333333333333333,
+      "k3": 0.15333333333333332,
+      "full": 0.23,
+      "wrong": "teddy-bear",
+      "count": 37,
+      "jump_k1_full": 0.14666666666666667,
+      "jump_k3_full": 0.07666666666666669
+    },
+    {
+      "name": "school bus",
+      "k1": 0.14,
+      "k3": 0.15333333333333332,
+      "full": 0.5566666666666666,
+      "wrong": "van",
+      "count": 89,
+      "jump_k1_full": 0.41666666666666663,
+      "jump_k3_full": 0.4033333333333333
+    },
+    {
+      "name": "calendar",
+      "k1": 0.0033333333333333335,
+      "k3": 0.16333333333333333,
+      "full": 0.55,
+      "wrong": "dishwasher",
+      "count": 31,
+      "jump_k1_full": 0.5466666666666667,
+      "jump_k3_full": 0.3866666666666667
+    },
+    {
+      "name": "raccoon",
+      "k1": 0.06,
+      "k3": 0.19333333333333333,
+      "full": 0.5733333333333334,
+      "wrong": "cat",
+      "count": 51,
+      "jump_k1_full": 0.5133333333333334,
+      "jump_k3_full": 0.38
+    },
+    {
+      "name": "garden hose",
+      "k1": 0.15333333333333332,
+      "k3": 0.21,
+      "full": 0.2633333333333333,
+      "wrong": "snake",
+      "count": 42,
+      "jump_k1_full": 0.10999999999999999,
+      "jump_k3_full": 0.053333333333333316
+    },
+    {
+      "name": "firetruck",
+      "k1": 0.016666666666666666,
+      "k3": 0.21666666666666667,
+      "full": 0.67,
+      "wrong": "truck",
+      "count": 42,
+      "jump_k1_full": 0.6533333333333333,
+      "jump_k3_full": 0.45333333333333337
+    },
+    {
+      "name": "spreadsheet",
+      "k1": 0.006666666666666667,
+      "k3": 0.23,
+      "full": 0.8333333333333334,
+      "wrong": "jail",
+      "count": 71,
+      "jump_k1_full": 0.8266666666666667,
+      "jump_k3_full": 0.6033333333333334
+    },
+    {
+      "name": "ambulance",
+      "k1": 0.06333333333333334,
+      "k3": 0.23333333333333334,
+      "full": 0.6966666666666667,
+      "wrong": "van",
+      "count": 62,
+      "jump_k1_full": 0.6333333333333333,
+      "jump_k3_full": 0.4633333333333333
+    },
+    {
+      "name": "cake",
+      "k1": 0.0,
+      "k3": 0.24,
+      "full": 0.6266666666666667,
+      "wrong": "birthday cake",
+      "count": 81,
+      "jump_k1_full": 0.6266666666666667,
+      "jump_k3_full": 0.3866666666666667
+    },
+    {
+      "name": "cooler",
+      "k1": 0.03,
+      "k3": 0.24,
+      "full": 0.33666666666666667,
+      "wrong": "toaster",
+      "count": 13,
+      "jump_k1_full": 0.30666666666666664,
+      "jump_k3_full": 0.09666666666666668
+    },
+    {
+      "name": "dog",
+      "k1": 0.06333333333333334,
+      "k3": 0.24,
+      "full": 0.43333333333333335,
+      "wrong": "horse",
+      "count": 13,
+      "jump_k1_full": 0.37,
+      "jump_k3_full": 0.19333333333333336
+    },
+    {
+      "name": "piano",
+      "k1": 0.013333333333333334,
+      "k3": 0.24666666666666667,
+      "full": 0.7033333333333334,
+      "wrong": "keyboard",
+      "count": 36,
+      "jump_k1_full": 0.6900000000000001,
+      "jump_k3_full": 0.45666666666666667
+    },
+    {
+      "name": "pool",
+      "k1": 0.016666666666666666,
+      "k3": 0.25,
+      "full": 0.34,
+      "wrong": "hockey puck",
+      "count": 15,
+      "jump_k1_full": 0.32333333333333336,
+      "jump_k3_full": 0.09000000000000002
+    },
+    {
+      "name": "marker",
+      "k1": 0.12,
+      "k3": 0.25333333333333335,
+      "full": 0.27666666666666667,
+      "wrong": "crayon",
+      "count": 29,
+      "jump_k1_full": 0.15666666666666668,
+      "jump_k3_full": 0.023333333333333317
+    }
+  ],
+  "biggest_wait_gain_top15": [
+    {
+      "name": "ladder",
+      "k1": 0.016666666666666666,
+      "k3": 0.8533333333333334,
+      "full": 0.93,
+      "wrong": "chair",
+      "count": 6,
+      "jump_k1_full": 0.9133333333333333,
+      "jump_k3_full": 0.07666666666666666
+    },
+    {
+      "name": "sun",
+      "k1": 0.013333333333333334,
+      "k3": 0.7266666666666667,
+      "full": 0.92,
+      "wrong": "spider",
+      "count": 10,
+      "jump_k1_full": 0.9066666666666667,
+      "jump_k3_full": 0.19333333333333336
+    },
+    {
+      "name": "The Mona Lisa",
+      "k1": 0.013333333333333334,
+      "k3": 0.5333333333333333,
+      "full": 0.9033333333333333,
+      "wrong": "picture frame",
+      "count": 22,
+      "jump_k1_full": 0.89,
+      "jump_k3_full": 0.37
+    },
+    {
+      "name": "stop sign",
+      "k1": 0.02,
+      "k3": 0.66,
+      "full": 0.9,
+      "wrong": "octagon",
+      "count": 23,
+      "jump_k1_full": 0.88,
+      "jump_k3_full": 0.24
+    },
+    {
+      "name": "television",
+      "k1": 0.006666666666666667,
+      "k3": 0.5833333333333334,
+      "full": 0.88,
+      "wrong": "microwave",
+      "count": 17,
+      "jump_k1_full": 0.8733333333333333,
+      "jump_k3_full": 0.29666666666666663
+    },
+    {
+      "name": "angel",
+      "k1": 0.06,
+      "k3": 0.5266666666666666,
+      "full": 0.9233333333333333,
+      "wrong": "bat",
+      "count": 13,
+      "jump_k1_full": 0.8633333333333333,
+      "jump_k3_full": 0.3966666666666667
+    },
+    {
+      "name": "hedgehog",
+      "k1": 0.05,
+      "k3": 0.30666666666666664,
+      "full": 0.9133333333333333,
+      "wrong": "sea turtle",
+      "count": 13,
+      "jump_k1_full": 0.8633333333333333,
+      "jump_k3_full": 0.6066666666666667
+    },
+    {
+      "name": "traffic light",
+      "k1": 0.05333333333333334,
+      "k3": 0.7233333333333334,
+      "full": 0.9133333333333333,
+      "wrong": "power outlet",
+      "count": 8,
+      "jump_k1_full": 0.86,
+      "jump_k3_full": 0.18999999999999995
+    },
+    {
+      "name": "rain",
+      "k1": 0.04666666666666667,
+      "k3": 0.77,
+      "full": 0.9033333333333333,
+      "wrong": "fence",
+      "count": 12,
+      "jump_k1_full": 0.8566666666666667,
+      "jump_k3_full": 0.1333333333333333
+    },
+    {
+      "name": "stove",
+      "k1": 0.006666666666666667,
+      "k3": 0.4533333333333333,
+      "full": 0.86,
+      "wrong": "peas",
+      "count": 19,
+      "jump_k1_full": 0.8533333333333333,
+      "jump_k3_full": 0.4066666666666667
+    },
+    {
+      "name": "syringe",
+      "k1": 0.03333333333333333,
+      "k3": 0.5433333333333333,
+      "full": 0.8833333333333333,
+      "wrong": "marker",
+      "count": 11,
+      "jump_k1_full": 0.85,
+      "jump_k3_full": 0.33999999999999997
+    },
+    {
+      "name": "cookie",
+      "k1": 0.0033333333333333335,
+      "k3": 0.48,
+      "full": 0.8466666666666667,
+      "wrong": "face",
+      "count": 24,
+      "jump_k1_full": 0.8433333333333334,
+      "jump_k3_full": 0.3666666666666667
+    },
+    {
+      "name": "sailboat",
+      "k1": 0.08,
+      "k3": 0.8333333333333334,
+      "full": 0.92,
+      "wrong": "speedboat",
+      "count": 9,
+      "jump_k1_full": 0.8400000000000001,
+      "jump_k3_full": 0.08666666666666667
+    },
+    {
+      "name": "lion",
+      "k1": 0.08666666666666667,
+      "k3": 0.6233333333333333,
+      "full": 0.9266666666666666,
+      "wrong": "teddy-bear",
+      "count": 7,
+      "jump_k1_full": 0.84,
+      "jump_k3_full": 0.30333333333333334
+    },
+    {
+      "name": "sink",
+      "k1": 0.013333333333333334,
+      "k3": 0.48,
+      "full": 0.85,
+      "wrong": "bathtub",
+      "count": 7,
+      "jump_k1_full": 0.8366666666666667,
+      "jump_k3_full": 0.37
+    }
+  ],
+  "cases": {
+    "useful_early": [
+      {
+        "drawing_id": "5225346708275200",
+        "true_class": "umbrella",
+        "total_strokes": 6,
+        "conf_stop_stroke": 1,
+        "conf_correct": true,
+        "wait_stop_stroke": 2,
+        "wait_correct": true,
+        "snapshots": [
+          {
+            "stroke": 1,
+            "pred": "umbrella",
+            "conf": 75.7,
+            "correct": true
+          },
+          {
+            "stroke": 2,
+            "pred": "umbrella",
+            "conf": 100.0,
+            "correct": true
+          },
+          {
+            "stroke": 3,
+            "pred": "umbrella",
+            "conf": 100.0,
+            "correct": true
+          },
+          {
+            "stroke": 6,
+            "pred": "umbrella",
+            "conf": 100.0,
+            "correct": true
+          }
+        ]
+      },
+      {
+        "drawing_id": "6334036244955136",
+        "true_class": "eyeglasses",
+        "total_strokes": 4,
+        "conf_stop_stroke": 1,
+        "conf_correct": true,
+        "wait_stop_stroke": 2,
+        "wait_correct": true,
+        "snapshots": [
+          {
+            "stroke": 1,
+            "pred": "eyeglasses",
+            "conf": 52.9,
+            "correct": true
+          },
+          {
+            "stroke": 2,
+            "pred": "eyeglasses",
+            "conf": 98.5,
+            "correct": true
+          },
+          {
+            "stroke": 3,
+            "pred": "eyeglasses",
+            "conf": 99.4,
+            "correct": true
+          },
+          {
+            "stroke": 4,
+            "pred": "eyeglasses",
+            "conf": 99.5,
+            "correct": true
+          }
+        ]
+      },
+      {
+        "drawing_id": "5795806999216128",
+        "true_class": "ladder",
+        "total_strokes": 4,
+        "conf_stop_stroke": 2,
+        "conf_correct": true,
+        "wait_stop_stroke": 2,
+        "wait_correct": true,
+        "snapshots": [
+          {
+            "stroke": 1,
+            "pred": "lollipop",
+            "conf": 3.9,
+            "correct": false
+          },
+          {
+            "stroke": 2,
+            "pred": "ladder",
+            "conf": 87.6,
+            "correct": true
+          },
+          {
+            "stroke": 3,
+            "pred": "ladder",
+            "conf": 98.7,
+            "correct": true
+          },
+          {
+            "stroke": 4,
+            "pred": "ladder",
+            "conf": 99.4,
+            "correct": true
+          }
+        ]
+      }
+    ],
+    "premature_mistakes": [
+      {
+        "drawing_id": "4995801749127168",
+        "true_class": "alarm clock",
+        "total_strokes": 5,
+        "conf_stop_stroke": 2,
+        "conf_correct": false,
+        "wait_stop_stroke": 3,
+        "wait_correct": true,
+        "snapshots": [
+          {
+            "stroke": 1,
+            "pred": "lion",
+            "conf": 7.2,
+            "correct": false
+          },
+          {
+            "stroke": 2,
+            "pred": "wristwatch",
+            "conf": 78.2,
+            "correct": false
+          },
+          {
+            "stroke": 3,
+            "pred": "alarm clock",
+            "conf": 94.7,
+            "correct": true
+          },
+          {
+            "stroke": 5,
+            "pred": "alarm clock",
+            "conf": 98.0,
+            "correct": true
+          }
+        ]
+      },
+      {
+        "drawing_id": "6618209350320128",
+        "true_class": "basketball",
+        "total_strokes": 4,
+        "conf_stop_stroke": 2,
+        "conf_correct": false,
+        "wait_stop_stroke": 4,
+        "wait_correct": true,
+        "snapshots": [
+          {
+            "stroke": 1,
+            "pred": "binoculars",
+            "conf": 4.1,
+            "correct": false
+          },
+          {
+            "stroke": 2,
+            "pred": "baseball",
+            "conf": 71.3,
+            "correct": false
+          },
+          {
+            "stroke": 3,
+            "pred": "baseball",
+            "conf": 62.6,
+            "correct": false
+          },
+          {
+            "stroke": 4,
+            "pred": "basketball",
+            "conf": 92.8,
+            "correct": true
+          }
+        ]
+      },
+      {
+        "drawing_id": "4769482352361472",
+        "true_class": "smiley face",
+        "total_strokes": 4,
+        "conf_stop_stroke": 2,
+        "conf_correct": false,
+        "wait_stop_stroke": 4,
+        "wait_correct": true,
+        "snapshots": [
+          {
+            "stroke": 1,
+            "pred": "circle",
+            "conf": 12.0,
+            "correct": false
+          },
+          {
+            "stroke": 2,
+            "pred": "cookie",
+            "conf": 55.5,
+            "correct": false
+          },
+          {
+            "stroke": 3,
+            "pred": "cookie",
+            "conf": 32.0,
+            "correct": false
+          },
+          {
+            "stroke": 4,
+            "pred": "smiley face",
+            "conf": 76.7,
+            "correct": true
+          }
+        ]
+      }
+    ]
+  }
+}

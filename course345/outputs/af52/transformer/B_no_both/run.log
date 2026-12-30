@@ -1,0 +1,3 @@
+Wed Dec 30 14:17:07 2026 0
+{"epoch": 1, "step": 1, "seen": 280, "loss": 5.987312970842634, "seconds": 0.84694504737854, "MB": 361}
+{"started": true, "epoch": 1, "step": 12, "views": 3360, "loss": 6.003364490327381}

@@ -1,0 +1,93 @@
+{
+  "before": {
+    "af52_plan": "092d29cfb32f84a90dabd9ac6990da1d0447ef4adf98fcdae83f3ac6bfbfdbe2",
+    "af52_train": "d7a2fb219b10c56801789f7009aac408b6aadbef251d321111fe0a9d87c7c133",
+    "fast_train": "a7eb4df4eca385ddcd392efd1f30ba732bbc9b3f67cd9ff296e09af081ba7e42",
+    "seq_fast": "28f781570bd0ea27c536cef854f574ca27ad3db50e81f96682d991732b7385a8",
+    "vision_fast": "1ee0779e7915dcf38c0752e43b5d51b2ab189d2d1e526d46413eb3200776e829"
+  },
+  "after": {
+    "af52_plan": "092d29cfb32f84a90dabd9ac6990da1d0447ef4adf98fcdae83f3ac6bfbfdbe2",
+    "af52_train": "7ed40eb054e76b3e3d9a94c4abf915d20b849e4e7818388cef256c8ef917c1c8",
+    "fast_train": "a7eb4df4eca385ddcd392efd1f30ba732bbc9b3f67cd9ff296e09af081ba7e42",
+    "seq_fast": "28f781570bd0ea27c536cef854f574ca27ad3db50e81f96682d991732b7385a8",
+    "vision_fast": "1ee0779e7915dcf38c0752e43b5d51b2ab189d2d1e526d46413eb3200776e829"
+  },
+  "retained": [
+    [
+      "transformer",
+      "B"
+    ],
+    [
+      "resnet18",
+      "B"
+    ],
+    [
+      "transformer",
+      "A"
+    ],
+    [
+      "resnet18",
+      "A"
+    ],
+    [
+      "transformer",
+      "C"
+    ],
+    [
+      "resnet18",
+      "C"
+    ],
+    [
+      "transformer",
+      "F"
+    ],
+    [
+      "resnet18",
+      "F"
+    ],
+    [
+      "transformer",
+      "D"
+    ],
+    [
+      "resnet18",
+      "D"
+    ],
+    [
+      "transformer",
+      "E"
+    ],
+    [
+      "resnet18",
+      "E"
+    ],
+    [
+      "transformer",
+      "B_no_number"
+    ],
+    [
+      "transformer",
+      "B_no_heading"
+    ],
+    [
+      "transformer",
+      "B_no_both"
+    ],
+    [
+      "transformer",
+      "B_permute"
+    ]
+  ],
+  "discarded": [
+    [
+      "resnet18",
+      "B_ink"
+    ],
+    [
+      "resnet18",
+      "B_order"
+    ]
+  ],
+  "change": "only planes scale 60 -> 56; retained jobs never call planes"
+}

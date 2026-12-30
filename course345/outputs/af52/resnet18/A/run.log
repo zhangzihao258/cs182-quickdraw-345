@@ -1,0 +1,10 @@
+Wed Dec 30 14:13:48 2026 0
+{"epoch": 1, "step": 1, "seen": 280, "loss": 5.963751220703125, "seconds": 1.5745954513549805, "MB": 2687}
+{"started": true, "epoch": 1, "step": 12, "views": 3360, "loss": 5.762016369047619}
+Wed Dec 30 15:20:18 2026 1
+{"shared_gpu": true}
+{"epoch": 1, "step": 50, "seen": 14000, "loss": 5.3308286830357146, "seconds": 53.53965783119202, "MB": 2776}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}

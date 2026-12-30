@@ -1,0 +1,21 @@
+Wed Dec 30 14:12:57 2026 0
+{"epoch": 1, "step": 1, "seen": 280, "loss": 5.986709158761161, "seconds": 0.8325693607330322, "MB": 361}
+{"started": true, "epoch": 1, "step": 12, "views": 3360, "loss": 6.003489467075893}
+Wed Dec 30 14:21:04 2026 1
+{"epoch": 1, "step": 50, "seen": 14000, "loss": 5.894310267857143, "seconds": 15.76133131980896, "MB": 591}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"epoch": 1, "step": 400, "seen": 112000, "loss": 4.935131138392857, "seconds": 130.1564302444458, "MB": 591}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"epoch": 1, "step": 800, "seen": 224000, "loss": 4.366226283482143, "seconds": 264.35302114486694, "MB": 593}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"epoch": 1, "step": 1200, "seen": 336000, "loss": 3.995786086309524, "seconds": 398.23931193351746, "MB": 593}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"epoch": 1, "step": 1600, "seen": 448000, "loss": 3.7493231026785714, "seconds": 520.3281347751617, "MB": 593}
+{"shared_gpu": true}
+{"epoch": 1, "views": 483000, "steps": 1725, "loss": 3.682960921325052, "seconds": 569.5370445251465, "signature": "bf378afc059bca082b189228a24f58acd5de40d358dbb526a013b4c49e0c8bd7", "full": 297225, "mean": 3.7709565217391305}
