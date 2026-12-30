@@ -1,0 +1,7 @@
+﻿seed,model,device,seconds,scope,peak_allocated_MiB,suffix99,end_to_end_diff,state_reset
+5511,trn,CPU,1229.8488640785217,training_and_evaluation,,0.0,0.0,True
+5511,spn,CPU,701.0791538999183,training_and_evaluation,,0.0,0.0,True
+5512,trn,NVIDIA L40S,150.45648756300216,training,7277.166015625,0.0,0.0,True
+5512,spn,NVIDIA L40S,133.63670465900213,training,4897.7021484375,0.0,0.0,True
+5513,trn,NVIDIA L40S,142.90868239899282,training,7292.154296875,0.0,0.0,True
+5513,spn,NVIDIA L40S,151.35874377599976,training,4897.99951171875,0.0,0.0,True

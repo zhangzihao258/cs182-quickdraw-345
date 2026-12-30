@@ -1,0 +1,21 @@
+{
+  "real_chain": {
+    "drawings": 12,
+    "cuts": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "max_error": 0.0,
+    "seeds": [
+      5511,
+      5512,
+      5513
+    ]
+  },
+  "fit_only": true,
+  "rows_replayed": 72,
+  "reward_formula": "2*correct-1-0.06*(strokes-1)",
+  "intervals": "3000 within-class bootstrap samples, paired by original, seeds averaged before resampling. Descriptive, reused eval."
+}

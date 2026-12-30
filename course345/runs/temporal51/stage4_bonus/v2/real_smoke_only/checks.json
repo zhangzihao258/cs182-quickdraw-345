@@ -1,0 +1,33 @@
+{
+  "kind": "integration only, no course scores",
+  "train": 345,
+  "fit": 345,
+  "cal": 0,
+  "eval": 0,
+  "prefixes": [
+    1707,
+    1680
+  ],
+  "epochs": 1,
+  "policy_epochs": 1,
+  "seed": 5511,
+  "head_seconds": 0.31346159998793155,
+  "total_seconds": 83.28507619991433,
+  "causality": {
+    "fit_drawings": 12,
+    "cuts": [
+      1,
+      2,
+      3
+    ],
+    "modifications": [
+      "replace",
+      "delete",
+      "extend"
+    ],
+    "max_abs_diff": 0.0,
+    "state_reset": true,
+    "backbone": "ccfbe08317b41b4acd48be4f352b2219405eaded27ca138932b1c89368bc3f0a",
+    "layout": "fixed batch, visible strokes only"
+  }
+}

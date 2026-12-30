@@ -1,0 +1,52 @@
+{
+  "R3-R2": {
+    "seeds": [
+      5511,
+      5512,
+      5513
+    ],
+    "observed_mean_pp": 0.24292615596963424,
+    "observed_sd_pp": 0.091597846918079,
+    "all_budgets_aligned": true
+  },
+  "R3-R4": {
+    "seeds": [
+      5511,
+      5512,
+      5513
+    ],
+    "observed_mean_pp": 0.2567287784679089,
+    "observed_sd_pp": 0.18313328685296879,
+    "all_budgets_aligned": true
+  },
+  "R3-R1": {
+    "seeds": [
+      5511,
+      5512,
+      5513
+    ],
+    "observed_mean_pp": 0.7342995169082125,
+    "observed_sd_pp": 0.08295364638408129,
+    "all_budgets_aligned": true
+  },
+  "R3-R0": {
+    "seeds": [
+      5511,
+      5512,
+      5513
+    ],
+    "observed_mean_pp": 1.2284334023464458,
+    "observed_sd_pp": 0.03913718945136742,
+    "all_budgets_aligned": true
+  },
+  "SPN-conf": {
+    "seeds": [
+      5511,
+      5512,
+      5513
+    ],
+    "observed_mean_pp": -10.525879917184266,
+    "observed_sd_pp": 8.458316890626035,
+    "all_budgets_aligned": false
+  }
+}

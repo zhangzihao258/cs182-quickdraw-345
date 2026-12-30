@@ -1,0 +1,72 @@
+import {Workbook,SpreadsheetFile} from '@oai/artifact-tool';
+import fs from 'node:fs/promises';
+import {fileURLToPath} from 'node:url';
+import path from 'node:path';
+const wdir=path.dirname(fileURLToPath(import.meta.url));
+const raw=JSON.parse(await fs.readFile(path.join(wdir,'rows.json'),'utf8'));
+const head=['实验组','识别器','停止策略或实验条件','固定三笔','三笔档准确率','三笔档均笔','与 Mori 对齐','三笔档早错率','终图准确率','二笔档准确率','二笔档均笔','五笔档准确率','五笔档均笔','0.80 档准确率','0.80 档均笔','固定一笔','固定二笔','固定五笔','三笔档早对率','终图 Top-5','评估画数','三笔档较固定三笔 (pp)','实验说明','数据来源'];
+const body=raw.map(row=>[...row.slice(0,21),null,...row.slice(21)]);
+const wb=Workbook.create(),sn='模型对比',sh=wb.worksheets.add(sn);
+const last=body.length+7,r=a=>sh.getRange(a);
+const dark='#233B50',blue='#336B87',pale='#DBEAF1',font='Helvetica Neue';
+sh.showGridLines=false;
+r('A1:Y'+last).format.font={name:font,size:10,color:dark};
+r('A1:Y'+last).format.verticalAlignment='center';
+r('A1:A'+last).format.columnWidth=2.83203125;
+const widths=[15,39,30,15,18,17,18,18,17,18,17,18,17,19,17,15,15,15,19,16,16,27,44,41];
+widths.forEach((v,i)=>{sh.getRangeByIndexes(1,1+i,1,1).format.columnWidth=v});
+r('B2').values=[['Quick, Draw! 345 类模型对比']];
+r('B2:Y2').format.font={name:font,size:14,bold:true,color:dark};
+r('B2:Y2').format.rowHeight=24;
+r('B2:Y2').format.borders={bottom:{style:'thin',color:'#B6CFDD'}};
+r('B3').values=[[sn]];
+r('B3').format.font={name:font,size:10,color:blue,bold:true};
+r('C3').values=[['任务三、四用同一组 12,075 张验证画。任务一为小样本验证，任务二为调参组，历史测试单列。空白表示未测或不适用。']];
+r('C3').format.font={name:font,size:10,color:blue,italic:true};
+r('B5').values=[['固定笔数与早停']];
+r('C5').values=[['固定三笔最多看三笔。三笔档允许提前或延后，匹配固定三笔的平均成本。早对和早错均以全部画为分母。0.80 档按置信度 0.80 的均笔设定。']];
+r('B6').values=[['三笔档对齐']];
+r('C6').values=[['同一识别器下与 Mori 比较，容差 0.01 笔。任务四显示通过的种子数，任务三显示汇总结果。对齐仅适用于三笔档。pp 表示百分点。']];
+r('B5:B6').format.font={name:font,size:10,bold:true,color:blue};
+r('B5:Y6').format.rowHeight=17;
+r('B7:Y'+last).values=[head,...body];
+const tbl=sh.tables.add('B7:Y'+last,true,'QuickDrawModels');
+tbl.style='TableStyleLight1';tbl.showFilterButton=true;tbl.showBandedRows=false;
+r('B7:Y'+last).format.rowHeight=14;
+r('B7:Y7').format.fill='#F2F2F2';
+r('B7:Y7').format.font={name:font,size:10,bold:true,color:dark};
+r('B7:Y7').format.horizontalAlignment='center';
+r('B8:D'+last).format.horizontalAlignment='left';
+r('E8:W'+last).format.horizontalAlignment='right';
+r('E8:V'+last).format.font={name:font,size:10,color:'#173D70'};
+r('F8:F'+last).format.font={name:font,size:10,color:dark,bold:true};
+r('X8:Y'+last).format.horizontalAlignment='left';
+for(const c of 'EFIJKMOQ RSTU'.replace(' ','')) r(c+'8:'+c+last).setNumberFormat('0.00%');
+for(const c of 'GLNP')r(c+'8:'+c+last).setNumberFormat('0.0000');
+r('V8:V'+last).setNumberFormat('#,##0');
+r('W8:W'+last).setNumberFormat('+0.00;-0.00;0.00');
+r('W8:W'+last).format.font={name:font,size:10,color:'#000000'};
+for(let i=0;i<body.length;i++){
+ const j=i+8,a=body[i];
+ if(a[3]!=null && a[4]!=null)r('W'+j).formulas=[['=(F'+j+'-E'+j+')*100']];
+ const mark=!i||a[0]!==body[i-1][0];
+ if(mark){
+  r('B'+j+':Y'+j).format.borders={top:{color:'#96B6C7',style:'thin'}};
+  r('A'+j).values=[['x']];r('A'+j).format.font={name:font,size:10,color:'#CBDAE1'};
+ }
+ if([8,31].includes(j))r('B'+j+':Y'+j).format.fill=pale;
+ else if(i%2===0)r('B'+j+':Y'+j).format.fill='#F4F8FA';
+ if(a[0]==='任务二外训')r('B'+j).format.fill='#FFE5C8';
+ if(a[0]==='历史测试')r('B'+j).format.fill='#E9EAF0';
+ if(a[6] && ['未对齐','未核验','0/3','1/3','2/3'].includes(a[6]))r('H'+j).format.font={name:font,size:10,color:'#A54B24'};
+ if(a[6]==='基准')r('D'+j).format.font={name:font,size:10,color:blue,bold:true};
+}
+sh.freezePanes.freezeRows(7);sh.freezePanes.freezeColumns(4);
+wb.recalculate();
+console.log((await wb.inspect({kind:'table',range:'模型对比!B7:J9',include:'values,formulas',tableMaxRows:3,tableMaxCols:9,maxChars:500})).ndjson);
+console.log((await wb.inspect({kind:'match',searchTerm:'#REF!|#DIV/0!|#VALUE!|#NAME\\?|#N/A|#NUM!|#NULL!|#SPILL!|#CALC!',options:{useRegex:true,maxResults:6},maxChars:230})).ndjson);
+await (await SpreadsheetFile.exportXlsx(wb)).save(path.resolve(process.argv[2]));
+for(const [name,range] of [['top','A1:J15'],['right','P7:Y11']]){
+ const img=await wb.render({sheetName:sn,range,scale:1,format:'png'});
+ await fs.writeFile(path.join(wdir,name+'.png'),new Uint8Array(await img.arrayBuffer()));
+}

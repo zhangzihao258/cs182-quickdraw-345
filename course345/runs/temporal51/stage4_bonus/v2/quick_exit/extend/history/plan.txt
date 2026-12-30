@@ -1,0 +1,1 @@
+Exploratory follow-up to Shape. Compare HistoryMori vs frozen Anchored, Mori and PosteriorMori at k3, with posterior-only, no-anchor and k2/5/tau80 controls. 5-fold by whole trajectory group for fit history. No threshold changes on eval. Same 0.01 tolerance and three seeds, historical lookup from fit only.

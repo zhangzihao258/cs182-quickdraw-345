@@ -1,0 +1,85 @@
+{
+  "seed": 5512,
+  "seconds": {
+    "spn": 133.63670465900213,
+    "trn": 150.45648756300216,
+    "local_eval_and_checks": 22.851417900063097
+  },
+  "causal": {
+    "fit_drawings": 12,
+    "cuts": [
+      1,
+      2,
+      3
+    ],
+    "modifications": [
+      "replace",
+      "delete",
+      "extend"
+    ],
+    "max_abs_diff": 0.0,
+    "state_reset": true,
+    "backbone": "ccfbe08317b41b4acd48be4f352b2219405eaded27ca138932b1c89368bc3f0a",
+    "layout": "fixed batch, visible strokes only"
+  },
+  "comparison": {
+    "2": {
+      "strictly_aligned": false,
+      "spn_minus_conf_strokes": -0.02492753623188393,
+      "spn_minus_conf_pp": -8.472049689440993
+    },
+    "3": {
+      "strictly_aligned": false,
+      "spn_minus_conf_strokes": -0.04886128364389242,
+      "spn_minus_conf_pp": -12.099378881987578
+    },
+    "5": {
+      "strictly_aligned": false,
+      "spn_minus_conf_strokes": 0.00248447204968949,
+      "spn_minus_conf_pp": -8.248447204968944
+    },
+    "tau80": {
+      "strictly_aligned": true,
+      "spn_minus_conf_strokes": -0.002318840579710102,
+      "spn_minus_conf_pp": -8.082815734989648
+    }
+  },
+  "trn": {
+    "R3-R2": {
+      "wins": 334,
+      "losses": 306,
+      "delta_pp": 0.2318840579710145,
+      "ci95_pp": [
+        -0.18219461697722567,
+        0.629399585921325
+      ]
+    },
+    "R3-R4": {
+      "wins": 344,
+      "losses": 288,
+      "delta_pp": 0.463768115942029,
+      "ci95_pp": [
+        0.07453416149068323,
+        0.8695652173913043
+      ]
+    },
+    "R3-R1": {
+      "wins": 428,
+      "losses": 340,
+      "delta_pp": 0.7287784679089027,
+      "ci95_pp": [
+        0.2981366459627329,
+        1.1594202898550725
+      ]
+    },
+    "R3-R0": {
+      "wins": 564,
+      "losses": 414,
+      "delta_pp": 1.2422360248447204,
+      "ci95_pp": [
+        0.7536231884057971,
+        1.7142857142857142
+      ]
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "counts": {
+    "fit": 34500,
+    "cal": 13800,
+    "eval": 12075
+  },
+  "source": "f472d3402ab80676b3f188ffda42273320b5c03e726d380bf55e042ff71fc630",
+  "roles_sha256": "6899cec02057d7806bf737a71287263de11edee90403bca1302f1e87a21c0eac",
+  "split": "83a427df719da19293d8aecc36e5098ac53e8bc44d6fee2e3996670dfb992b41",
+  "labels": "305040dd185b7259a4795da7a5be4145837ddb9b4f61a5b4c366ab0e4e2e9360",
+  "archive": "8a4292644355b8b925274c5bba2486d9f808d30af3dfd635ce0786fd7f5d1f5d",
+  "reserved_excluded": 34500,
+  "temperature_excluded": 8625,
+  "validation_history": "Reused stage3 validation roles. No fresh holdout. No model selection.",
+  "trajectory_groups": 68995,
+  "duplicate_excess": 5,
+  "train_prefixes": 2393367,
+  "val_prefixes": 513035
+}

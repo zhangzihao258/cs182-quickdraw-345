@@ -1,0 +1,34 @@
+{
+  "real_trajectory": {
+    "fit_drawings": 12,
+    "cuts": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "seeds": [
+      5511,
+      5512,
+      5513
+    ],
+    "methods_per_seed": 8,
+    "max_diff": 0.0
+  },
+  "metrics_recomputed": 132,
+  "geometry_check_per_seed": 212,
+  "suffix99": {
+    "5511": [
+      0.0,
+      0.0
+    ],
+    "5512": [
+      0.0,
+      0.0
+    ],
+    "5513": [
+      0.0,
+      0.0
+    ]
+  }
+}

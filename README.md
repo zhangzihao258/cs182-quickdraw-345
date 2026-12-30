@@ -1,5 +1,7 @@
 # CS182 · Quick, Draw! Recognition from Early Strokes (345 Classes)
 
+> **[任务四 Bonus · 三种子完整结果与代码](course345/runs/temporal51/stage4_bonus/v2/README.md)** · [Excel 模型对比表](course345/runs/temporal51/stage4_bonus/v2/CS182_模型对比.xlsx)。任务四已完成三种子评估，下方早期快照中的等待状态已过期。
+
 > **上海科技大学 CS182 Introduction to Machine Learning (Fall 2026) — Problem #1 组内协作与成果交接仓库**
 >
 > 本仓库汇集了 **345 类课程数据（690,000 张草图）** 上的实验代码、评测结果、图表、交互汇报和可编辑 PPT。纯课程训练与使用 ImageNet 初始化的迁移实验分开报告。

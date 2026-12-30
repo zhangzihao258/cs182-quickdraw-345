@@ -1,0 +1,108 @@
+{
+  "seed": 5512,
+  "thresholds": {
+    "2": {
+      "Posterior": {
+        "threshold": -0.24115732312201346,
+        "cal_mean": 1.8532608695652173,
+        "target": 1.8532608695652173
+      },
+      "PosteriorMori": {
+        "threshold": -0.15936374664180963,
+        "cal_mean": 1.8532608695652173,
+        "target": 1.8532608695652173
+      },
+      "History": {
+        "threshold": -0.22931084036876012,
+        "cal_mean": 1.8531884057971015,
+        "target": 1.8532608695652173
+      },
+      "HistoryMori": {
+        "threshold": -0.16098484769409105,
+        "cal_mean": 1.8532608695652173,
+        "target": 1.8532608695652173
+      }
+    },
+    "3": {
+      "Posterior": {
+        "threshold": -0.1316463798280375,
+        "cal_mean": 2.5607246376811594,
+        "target": 2.5607246376811594
+      },
+      "PosteriorMori": {
+        "threshold": 0.06092012673648398,
+        "cal_mean": 2.5607246376811594,
+        "target": 2.5607246376811594
+      },
+      "History": {
+        "threshold": -0.14353375136832258,
+        "cal_mean": 2.5607246376811594,
+        "target": 2.5607246376811594
+      },
+      "HistoryMori": {
+        "threshold": 0.04558212310027546,
+        "cal_mean": 2.5606521739130437,
+        "target": 2.5607246376811594
+      }
+    },
+    "5": {
+      "Posterior": {
+        "threshold": -0.04046501964328749,
+        "cal_mean": 3.5645652173913045,
+        "target": 3.5645652173913045
+      },
+      "PosteriorMori": {
+        "threshold": 0.3281485345216799,
+        "cal_mean": 3.5645652173913045,
+        "target": 3.5645652173913045
+      },
+      "History": {
+        "threshold": -0.041122741996868745,
+        "cal_mean": 3.5646376811594203,
+        "target": 3.5645652173913045
+      },
+      "HistoryMori": {
+        "threshold": 0.31400702148773285,
+        "cal_mean": 3.5645652173913045,
+        "target": 3.5645652173913045
+      }
+    },
+    "tau80": {
+      "Posterior": {
+        "threshold": -0.03477392345707936,
+        "cal_mean": 3.5919565217391303,
+        "target": 3.5920289855072465
+      },
+      "PosteriorMori": {
+        "threshold": 0.3389944601815011,
+        "cal_mean": 3.5920289855072465,
+        "target": 3.5920289855072465
+      },
+      "History": {
+        "threshold": -0.03593445196770488,
+        "cal_mean": 3.5919565217391303,
+        "target": 3.5920289855072465
+      },
+      "HistoryMori": {
+        "threshold": 0.32621623575806835,
+        "cal_mean": 3.5920289855072465,
+        "target": 3.5920289855072465
+      }
+    }
+  },
+  "code": "cb46d1951e34d1dc65eaed3cd03214197f7984bdf2db6978acdbcf2218280d43",
+  "model": "9d2a58f53f2b2d2ecfc8db22ff2c665f8dd4c6f7e53c383633adb2857148796a",
+  "table": "8d9d98a9ee37710925e1b4e237e86c8eb55b112137108c8482540bb7aed8c4d2",
+  "checks": {
+    "suffix99": 0.0,
+    "reset": true,
+    "drawings": 96
+  },
+  "fold_prefix_counts": [
+    33994,
+    34978,
+    34771,
+    34357,
+    33985
+  ]
+}

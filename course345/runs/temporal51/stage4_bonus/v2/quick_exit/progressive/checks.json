@@ -1,0 +1,25 @@
+{
+  "real_chain": {
+    "max_error": 0.0,
+    "fit_drawings": 12,
+    "cuts": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "networks": 6
+  },
+  "verified_metrics_rows": 78,
+  "seconds": 697.1950034000911,
+  "parameters": 67790,
+  "epochs": 4,
+  "n_train": 483000,
+  "n_eval": 12075,
+  "seeds": [
+    5511,
+    5512,
+    5513
+  ],
+  "suffix99": 0.0
+}

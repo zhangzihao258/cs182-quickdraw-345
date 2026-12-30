@@ -1,0 +1,46 @@
+[
+  {
+    "type": "wait_fix",
+    "eligible": 155,
+    "eval_row": 6626,
+    "n": 10,
+    "true": "motorbike",
+    "mori_t": 4,
+    "mori": "dumbbell",
+    "new_t": 5,
+    "new": "motorbike"
+  },
+  {
+    "type": "save_right",
+    "eligible": 315,
+    "eval_row": 5931,
+    "n": 5,
+    "true": "light bulb",
+    "mori_t": 4,
+    "mori": "light bulb",
+    "new_t": 3,
+    "new": "light bulb"
+  },
+  {
+    "type": "early_miss",
+    "eligible": 65,
+    "eval_row": 4972,
+    "n": 7,
+    "true": "helicopter",
+    "mori_t": 3,
+    "mori": "helicopter",
+    "new_t": 2,
+    "new": "chandelier"
+  },
+  {
+    "type": "wait_miss",
+    "eligible": 18,
+    "eval_row": 4633,
+    "n": 6,
+    "true": "grapes",
+    "mori_t": 4,
+    "mori": "grapes",
+    "new_t": 5,
+    "new": "camouflage"
+  }
+]

@@ -1,0 +1,86 @@
+{
+  "seed": 5511,
+  "seconds": {
+    "trn": 1229.8488640785217,
+    "spn": 701.0791538999183,
+    "pair_wall": 1229.8488640785217
+  },
+  "clock": "TRN process start to results file mtime",
+  "causal": {
+    "fit_drawings": 12,
+    "cuts": [
+      1,
+      2,
+      3
+    ],
+    "modifications": [
+      "replace",
+      "delete",
+      "extend"
+    ],
+    "max_abs_diff": 0.0,
+    "state_reset": true,
+    "backbone": "ccfbe08317b41b4acd48be4f352b2219405eaded27ca138932b1c89368bc3f0a",
+    "layout": "fixed batch, visible strokes only"
+  },
+  "comparison": {
+    "2": {
+      "strictly_aligned": false,
+      "spn_minus_conf_strokes": 0.032049689440993845,
+      "spn_minus_conf_pp": -13.681159420289854
+    },
+    "3": {
+      "strictly_aligned": true,
+      "spn_minus_conf_strokes": 0.0042236024844717335,
+      "spn_minus_conf_pp": -18.086956521739133
+    },
+    "5": {
+      "strictly_aligned": false,
+      "spn_minus_conf_strokes": -0.011180124223602483,
+      "spn_minus_conf_pp": -15.395445134575569
+    },
+    "tau80": {
+      "strictly_aligned": false,
+      "spn_minus_conf_strokes": -0.0066252587991715295,
+      "spn_minus_conf_pp": -15.188405797101447
+    }
+  },
+  "trn": {
+    "R3-R2": {
+      "wins": 288,
+      "losses": 269,
+      "delta_pp": 0.15734989648033126,
+      "ci95_pp": [
+        -0.2153209109730849,
+        0.546583850931677
+      ]
+    },
+    "R3-R4": {
+      "wins": 296,
+      "losses": 273,
+      "delta_pp": 0.19047619047619047,
+      "ci95_pp": [
+        -0.1741200828157349,
+        0.5548654244306418
+      ]
+    },
+    "R3-R1": {
+      "wins": 389,
+      "losses": 310,
+      "delta_pp": 0.6542443064182194,
+      "ci95_pp": [
+        0.2318840579710145,
+        1.0766045548654244
+      ]
+    },
+    "R3-R0": {
+      "wins": 552,
+      "losses": 409,
+      "delta_pp": 1.1842650103519667,
+      "ci95_pp": [
+        0.6873706004140787,
+        1.68944099378882
+      ]
+    }
+  }
+}

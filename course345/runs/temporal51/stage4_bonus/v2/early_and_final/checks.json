@@ -1,0 +1,22 @@
+{
+  "suffix99": {
+    "5511": 0.0,
+    "5512": 0.0,
+    "5513": 0.0
+  },
+  "drawings": 128,
+  "cuts": [
+    1,
+    2,
+    3,
+    5,
+    7
+  ],
+  "original_prefixes_match": true,
+  "prior_stopping_replayed": true,
+  "roles": "eval only",
+  "recipe": "long50_gray128_G_only_seed42_epoch50",
+  "trn": "After stroke 3 apply the frozen R3 to the last three cumulative images. Extrapolation only.",
+  "full": "Read prediction at natural end offline, no online end flag. SPN and confidence share LSTM.",
+  "aggregation": "Unweighted mean of three seeds on the same 12075 drawings. See spn_contrasts.csv for alignment."
+}

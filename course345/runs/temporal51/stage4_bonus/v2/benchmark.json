@@ -1,0 +1,17 @@
+{
+  "backbone": "ccfbe08317b41b4acd48be4f352b2219405eaded27ca138932b1c89368bc3f0a",
+  "remote_reference": "long50/runs/resnet18/val.npz",
+  "reference_sha256": "b10b46e2b01f33dca72cce4dcc424db130e2fbb1da73bf309fb8c8f28a53626b",
+  "reference_precision": "GPU BF16",
+  "candidate_precision": "CPU FP32",
+  "sample": "16 fit drawings x first three prefixes",
+  "raster_sha256": "929e2bab1c1c4475bf2b7d2376cb117fa210d5e8c69b20aa64bb1fdad7651504",
+  "pixel_identical": true,
+  "linear_max_abs": 0.0,
+  "top1_matches": 48,
+  "total": 48,
+  "seconds": 0.9826537999324501,
+  "threads": 4,
+  "cpu_prefixes_per_second": 48.84731530402634,
+  "cpu_forward_hours_est": 16.52770236939394
+}
